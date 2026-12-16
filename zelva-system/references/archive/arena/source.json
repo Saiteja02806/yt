@@ -1,0 +1,38 @@
+{
+  "input": "C:\\Users\\chund\\OneDrive\\Desktop\\zelva videos\\vidssave.com He Broke Out To Fight Lions 🦁 720P.mp4",
+  "sha256": "1608a1fabf4f2242922631834449fcc9eeecc90fbefdbf92c5823fc29f1af362",
+  "width": 720,
+  "height": 1280,
+  "avg_frame_rate": "24000/1001",
+  "duration": "114.948167",
+  "nb_frames": "2756",
+  "disposition": {
+    "default": 1,
+    "dub": 0,
+    "original": 0,
+    "comment": 0,
+    "lyrics": 0,
+    "karaoke": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "visual_impaired": 0,
+    "clean_effects": 0,
+    "attached_pic": 0,
+    "timed_thumbnails": 0,
+    "non_diegetic": 0,
+    "captions": 0,
+    "descriptions": 0,
+    "metadata": 0,
+    "dependent": 0,
+    "still_image": 0,
+    "multilayer": 0
+  },
+  "tags": {
+    "language": "und",
+    "handler_name": "ISO Media file produced by Google Inc."
+  },
+  "decoded_frames": 2756,
+  "native_sheets": 58,
+  "overview_frames": 231,
+  "transition_candidates": 100
+}

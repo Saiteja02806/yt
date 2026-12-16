@@ -1,0 +1,202 @@
+{
+  "fps": 30,
+  "duration": 36.402,
+  "durationInFrames": 1093,
+  "hasAudio": true,
+  "audioFile": "mind_reel02_mix.mp3",
+  "shots": {
+    "s01_end": 3.309,
+    "s02_end": 9.031,
+    "s03_end": 11.72,
+    "s04_end": 13.251,
+    "s05_end": 14.514,
+    "s06_end": 17.773,
+    "s07_end": 21.8,
+    "s08_end": 25.67,
+    "s09_end": 32.014,
+    "s10_end": 34.153,
+    "s11_end": 36.402,
+    "s02_futAt": 4.619,
+    "s02_elseAt": 7.957,
+    "s06_sendAt": 16.123,
+    "s07_photoAt": 21.007,
+    "s09_winAt": 29.31
+  },
+  "captions": [
+    {
+      "s": 0.1,
+      "e": 0.76,
+      "text": "Your brain thinks"
+    },
+    {
+      "s": 0.76,
+      "e": 1.859,
+      "text": "the future you"
+    },
+    {
+      "s": 1.859,
+      "e": 3.179,
+      "text": "is a total stranger."
+    },
+    {
+      "s": 3.439,
+      "e": 4.379,
+      "text": "Brain scans show it."
+    },
+    {
+      "s": 4.619,
+      "e": 5.574,
+      "text": "Picture yourself"
+    },
+    {
+      "s": 5.574,
+      "e": 6.338,
+      "text": "ten years from now,"
+    },
+    {
+      "s": 6.518,
+      "e": 7.153,
+      "text": "and your brain reacts"
+    },
+    {
+      "s": 7.153,
+      "e": 8.107,
+      "text": "like it's picturing"
+    },
+    {
+      "s": 8.107,
+      "e": 8.901,
+      "text": "someone else."
+    },
+    {
+      "s": 9.161,
+      "e": 10.206,
+      "text": "And nobody makes"
+    },
+    {
+      "s": 10.206,
+      "e": 10.903,
+      "text": "sacrifices"
+    },
+    {
+      "s": 10.903,
+      "e": 11.6,
+      "text": "for a stranger."
+    },
+    {
+      "s": 11.84,
+      "e": 13.171,
+      "text": "So you skip the gym,"
+    },
+    {
+      "s": 13.331,
+      "e": 14.474,
+      "text": "spend your savings,"
+    },
+    {
+      "s": 14.474,
+      "e": 15.903,
+      "text": "stay up till 3 AM,"
+    },
+    {
+      "s": 16.123,
+      "e": 16.878,
+      "text": "and leave the mess"
+    },
+    {
+      "s": 16.878,
+      "e": 17.633,
+      "text": "for future you."
+    },
+    {
+      "s": 17.913,
+      "e": 18.599,
+      "text": "So how do you"
+    },
+    {
+      "s": 18.599,
+      "e": 19.629,
+      "text": "make your brain care?"
+    },
+    {
+      "s": 19.889,
+      "e": 20.777,
+      "text": "Not willpower."
+    },
+    {
+      "s": 21.057,
+      "e": 21.67,
+      "text": "A photo."
+    },
+    {
+      "s": 21.93,
+      "e": 22.691,
+      "text": "In one study,"
+    },
+    {
+      "s": 22.831,
+      "e": 24.19,
+      "text": "people saw their own face,"
+    },
+    {
+      "s": 24.19,
+      "e": 25.55,
+      "text": "aged to look seventy."
+    },
+    {
+      "s": 25.79,
+      "e": 26.598,
+      "text": "Then they decided"
+    },
+    {
+      "s": 26.598,
+      "e": 27.245,
+      "text": "how much money"
+    },
+    {
+      "s": 27.245,
+      "e": 28.215,
+      "text": "to save for later."
+    },
+    {
+      "s": 28.455,
+      "e": 29.31,
+      "text": "They saved more"
+    },
+    {
+      "s": 29.31,
+      "e": 30.164,
+      "text": "than twice as much"
+    },
+    {
+      "s": 30.164,
+      "e": 31.019,
+      "text": "as people who saw"
+    },
+    {
+      "s": 31.019,
+      "e": 31.874,
+      "text": "their normal face."
+    },
+    {
+      "s": 32.154,
+      "e": 32.898,
+      "text": "A stranger is"
+    },
+    {
+      "s": 32.898,
+      "e": 34.013,
+      "text": "easy to ignore."
+    },
+    {
+      "s": 34.293,
+      "e": 35.784,
+      "text": "Your own wrinkled face"
+    },
+    {
+      "s": 35.784,
+      "e": 36.032,
+      "text": "isn't."
+    }
+  ]
+}

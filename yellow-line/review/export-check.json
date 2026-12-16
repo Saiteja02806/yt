@@ -1,0 +1,18 @@
+{
+  "duration_s": 40.0,
+  "frames": 960,
+  "dimensions": [
+    720,
+    1280
+  ],
+  "fps": 24,
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "catch_frame": 458,
+    "catch_offset_samples": 0,
+    "catch_source_correlation": 0.998855
+  },
+  "isolated_flash_frames": [],
+  "darkest_frame_mean_y": 107.234
+}

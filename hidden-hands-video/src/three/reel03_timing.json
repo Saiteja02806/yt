@@ -1,0 +1,225 @@
+{
+  "fps": 30,
+  "duration": 45.577,
+  "durationInFrames": 1368,
+  "hasAudio": true,
+  "audioFile": "mind_reel03_mix.mp3",
+  "shots": {
+    "s01_end": 4.272,
+    "s02_end": 10.414,
+    "s03_end": 13.268,
+    "s04_end": 17.485,
+    "s05_end": 24.349,
+    "s06_end": 28.73,
+    "s07_end": 30.393,
+    "s08_end": 35.474,
+    "s09_end": 39.952,
+    "s10_end": 42.94,
+    "s11_end": 45.577,
+    "s01_flipAt": 1.644,
+    "s06_stepAt": 27.184,
+    "s08_planAt": 33.412
+  },
+  "captions": [
+    {
+      "s": 0.1,
+      "e": 1.065,
+      "text": "Daydreaming about"
+    },
+    {
+      "s": 1.065,
+      "e": 1.644,
+      "text": "your dream job"
+    },
+    {
+      "s": 1.644,
+      "e": 2.801,
+      "text": "actually makes you"
+    },
+    {
+      "s": 2.801,
+      "e": 4.152,
+      "text": "less likely to get it."
+    },
+    {
+      "s": 4.392,
+      "e": 5.314,
+      "text": "In a real study,"
+    },
+    {
+      "s": 5.474,
+      "e": 6.953,
+      "text": "the people who pictured"
+    },
+    {
+      "s": 6.953,
+      "e": 7.798,
+      "text": "success the most"
+    },
+    {
+      "s": 7.798,
+      "e": 9.066,
+      "text": "got fewer job offers,"
+    },
+    {
+      "s": 9.246,
+      "e": 10.274,
+      "text": "and lower pay."
+    },
+    {
+      "s": 10.554,
+      "e": 10.809,
+      "text": "Wait,"
+    },
+    {
+      "s": 11.009,
+      "e": 12.245,
+      "text": "isn't visualizing your goal"
+    },
+    {
+      "s": 12.245,
+      "e": 13.128,
+      "text": "supposed to help?"
+    },
+    {
+      "s": 13.408,
+      "e": 14.15,
+      "text": "Here's the problem."
+    },
+    {
+      "s": 14.37,
+      "e": 14.967,
+      "text": "Your brain treats"
+    },
+    {
+      "s": 14.967,
+      "e": 15.962,
+      "text": "a vivid daydream"
+    },
+    {
+      "s": 15.962,
+      "e": 17.355,
+      "text": "like you already won."
+    },
+    {
+      "s": 17.615,
+      "e": 18.759,
+      "text": "When people fantasized"
+    },
+    {
+      "s": 18.759,
+      "e": 19.413,
+      "text": "about winning,"
+    },
+    {
+      "s": 19.573,
+      "e": 20.488,
+      "text": "their blood pressure"
+    },
+    {
+      "s": 20.488,
+      "e": 21.403,
+      "text": "actually dropped."
+    },
+    {
+      "s": 21.623,
+      "e": 22.941,
+      "text": "Their brain felt done,"
+    },
+    {
+      "s": 23.121,
+      "e": 24.199,
+      "text": "and powered down."
+    },
+    {
+      "s": 24.499,
+      "e": 25.489,
+      "text": "So how do you use"
+    },
+    {
+      "s": 25.489,
+      "e": 26.479,
+      "text": "your imagination"
+    },
+    {
+      "s": 26.479,
+      "e": 26.974,
+      "text": "the right way?"
+    },
+    {
+      "s": 27.234,
+      "e": 28.59,
+      "text": "Add one extra step."
+    },
+    {
+      "s": 28.87,
+      "e": 29.326,
+      "text": "First,"
+    },
+    {
+      "s": 29.486,
+      "e": 30.273,
+      "text": "picture the win."
+    },
+    {
+      "s": 30.513,
+      "e": 31.897,
+      "text": "Then picture the exact"
+    },
+    {
+      "s": 31.897,
+      "e": 33.282,
+      "text": "obstacle that could stop you,"
+    },
+    {
+      "s": 33.462,
+      "e": 34.779,
+      "text": "and decide what you'll do"
+    },
+    {
+      "s": 34.779,
+      "e": 35.344,
+      "text": "when it hits."
+    },
+    {
+      "s": 35.604,
+      "e": 36.55,
+      "text": "Now your brain sees"
+    },
+    {
+      "s": 36.55,
+      "e": 37.968,
+      "text": "an unsolved problem,"
+    },
+    {
+      "s": 38.148,
+      "e": 39.358,
+      "text": "and gives you the energy"
+    },
+    {
+      "s": 39.358,
+      "e": 39.812,
+      "text": "to move."
+    },
+    {
+      "s": 40.092,
+      "e": 41.137,
+      "text": "Daydreaming doesn't fail"
+    },
+    {
+      "s": 41.137,
+      "e": 42.81,
+      "text": "because you dreamed too big."
+    },
+    {
+      "s": 43.07,
+      "e": 44.495,
+      "text": "It fails because you stopped"
+    },
+    {
+      "s": 44.495,
+      "e": 45.207,
+      "text": "at the good part."
+    }
+  ]
+}

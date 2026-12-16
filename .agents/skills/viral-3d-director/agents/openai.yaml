@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Explainer Director"
+  short_description: "Select a format and plan the action, camera and sound"
+  default_prompt: "Use $viral-3d-director to plan an original 3D short in this format for the separate explainer channel."

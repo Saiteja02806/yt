@@ -1,0 +1,4 @@
+interface:
+  display_name: "Painted Horse Acting"
+  short_description: "Direct facial reactions and hand gestures"
+  default_prompt: "Use $painted-horse-acting to time a glance, a hand gesture and a smile in my supplied Three.js pack."

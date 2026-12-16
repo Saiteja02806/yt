@@ -1,0 +1,12 @@
+{
+  "engine": "toon",
+  "title": "Tree Shadow — Character & BG Set Design",
+  "scenes": [
+    "s01_design_showcase"
+  ],
+  "end": 5.0,
+  "settings": {
+    "format": "vertical",
+    "look": "cinema"
+  }
+}

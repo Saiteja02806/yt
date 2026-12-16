@@ -1,0 +1,139 @@
+{
+  "roles": {
+    "prisoner": {
+      "W": 0.45, "hh": 0.96, "bw": 0.72, "bh": 1.02, "leg": 1.18,
+      "coat": [0.94, 0.91, 0.85], "costume": "prison_stripes", "inmate_num": "1127",
+      "hair_style": "tufts", "hair_rgb": [0.045, 0.024, 0.018], "hat": "none",
+      "faces": {
+        "beg":      {"eyes": "beg", "brows": "worried", "mouth": "wavy", "blush": true, "sweat": true},
+        "happy":    {"eyes": "happy", "brows": "raised", "mouth": "grin", "blush": true},
+        "scheme":   {"eyes": "sleepy", "brows": "angry", "mouth": "grin"},
+        "smug":     {"eyes": "sleepy", "brows": "raised", "mouth": "smirk"},
+        "gritted":  {"eyes": "dot", "brows": "worried", "mouth": "gritted"},
+        "innocent": {"eyes": "dot", "brows": "raised", "mouth": "smile", "look": 0.03},
+        "sleep":    {"eyes": "sleep", "brows": "flat", "mouth": "smile"},
+        "shock":    {"eyes": "ring", "brows": "raised", "mouth": "o", "sweat": true},
+        "blink":    {"eyes": "blink", "brows": "flat", "mouth": "smile"}
+      }
+    },
+    "judge": {
+      "W": 0.46, "hh": 0.94, "bw": 0.78, "bh": 1.08, "leg": 1.02,
+      "coat": [0.045, 0.042, 0.052], "costume": "judicial_robe",
+      "hair_style": "none", "hair_rgb": [0.86, 0.85, 0.84],
+      "hat": "wig", "hat_col": [0.90, 0.89, 0.86],
+      "glasses": true, "tache": ["curly", [202, 198, 206, 255]],
+      "faces": {
+        "confused": {"eyes": "dot", "brows": "worried", "mouth": "wavy"},
+        "shrug":    {"eyes": "sleepy", "brows": "raised", "mouth": "flat"},
+        "calm":     {"eyes": "dot", "brows": "flat", "mouth": "flat"},
+        "blink":    {"eyes": "blink", "brows": "flat", "mouth": "flat"}
+      }
+    },
+    "guard_a": {
+      "W": 0.46, "hh": 0.95, "bw": 0.80, "bh": 1.06, "leg": 1.08,
+      "coat": [0.16, 0.22, 0.13], "costume": "uniform_belt", "suspenders": false,
+      "hair_style": "sides", "hair_rgb": [0.04, 0.024, 0.018],
+      "hat": "peaked", "hat_col": [0.11, 0.15, 0.09], "band": [0.82, 0.62, 0.16],
+      "faces": {
+        "chill":      {"eyes": "sleepy", "brows": "flat", "mouth": "smile"},
+        "alert":      {"eyes": "ring", "brows": "raised", "mouth": "o"},
+        "suspicious": {"eyes": "sleepy", "brows": "angry", "mouth": "flat"},
+        "happy":      {"eyes": "happy", "brows": "raised", "mouth": "grin"},
+        "smug":       {"eyes": "sleepy", "brows": "raised", "mouth": "smirk"},
+        "scheme":     {"eyes": "sleepy", "brows": "angry", "mouth": "grin"},
+        "blink":      {"eyes": "blink", "brows": "flat", "mouth": "flat"}
+      }
+    },
+    "guard_b": {
+      "W": 0.42, "hh": 1.00, "bw": 0.62, "bh": 1.14, "leg": 1.28,
+      "coat": [0.54, 0.40, 0.18], "costume": "uniform_belt", "suspenders": true,
+      "hair_style": "sides", "hair_rgb": [0.24, 0.11, 0.04],
+      "hat": "ranger", "hat_col": [0.26, 0.18, 0.09], "band": [0.10, 0.07, 0.04],
+      "faces": {
+        "suspicious": {"eyes": "small", "brows": "angry", "mouth": "flat", "look": 0.03},
+        "alert":      {"eyes": "ring", "brows": "raised", "mouth": "o"},
+        "stern":      {"eyes": "small", "brows": "angry", "mouth": "frown"},
+        "happy":      {"eyes": "happy", "brows": "raised", "mouth": "grin"},
+        "smug":       {"eyes": "sleepy", "brows": "raised", "mouth": "smirk"},
+        "scheme":     {"eyes": "sleepy", "brows": "angry", "mouth": "grin"},
+        "blink":      {"eyes": "blink", "brows": "flat", "mouth": "flat"}
+      }
+    },
+    "manager": {
+      "W": 0.45, "hh": 0.95, "bw": 0.74, "bh": 0.96, "leg": 1.08,
+      "coat": [0.14, 0.15, 0.19], "costume": "pinstripe_suit",
+      "hair_style": "sides", "hair_rgb": [0.025, 0.022, 0.028],
+      "hat": "bowler", "hat_col": [0.048, 0.045, 0.055], "band": [0.018, 0.016, 0.020],
+      "tache": ["brush", [45, 30, 40, 255]],
+      "faces": {
+        "sweat": {"eyes": "ring", "brows": "worried", "mouth": "frown", "sweat": true, "multi_sweat": true},
+        "angry": {"eyes": "dot", "brows": "angry", "mouth": "gritted"},
+        "shock": {"eyes": "ring", "brows": "raised", "mouth": "o", "sweat": true},
+        "calm":  {"eyes": "dot", "brows": "flat", "mouth": "smile"},
+        "blink": {"eyes": "blink", "brows": "flat", "mouth": "smile"}
+      }
+    },
+    "detective": {
+      "W": 0.43, "hh": 0.99, "bw": 0.63, "bh": 1.10, "leg": 1.24,
+      "coat": [0.58, 0.40, 0.18], "costume": "trench_coat",
+      "hair_style": "sides", "hair_rgb": [0.30, 0.13, 0.04],
+      "hat": "newsboy", "hat_col": [0.34, 0.22, 0.11], "stripe": [0.66, 0.54, 0.34],
+      "glasses": true,
+      "faces": {
+        "inspect":  {"eyes": "sleepy", "brows": "flat", "mouth": "flat", "look": 0.02},
+        "confused": {"eyes": "dot", "brows": "worried", "mouth": "wavy"},
+        "calm":     {"eyes": "dot", "brows": "flat", "mouth": "flat"},
+        "blink":    {"eyes": "blink", "brows": "flat", "mouth": "flat"}
+      }
+    },
+    "police_a": {
+      "W": 0.44, "hh": 0.97, "bw": 0.68, "bh": 1.08, "leg": 1.18,
+      "coat": [0.08, 0.15, 0.38], "costume": "uniform_belt", "suspenders": false,
+      "belt_rgba": [24, 24, 30, 255], "buckle_rgba": [212, 218, 228, 255],
+      "badge_rgba": [212, 218, 228, 255], "tie_rgba": [18, 28, 62, 255],
+      "hair_style": "sides", "hair_rgb": [0.035, 0.025, 0.022],
+      "hat": "police_cap", "hat_col": [0.06, 0.11, 0.28], "band": [0.76, 0.80, 0.88],
+      "faces": {
+        "stern": {"eyes": "dot", "brows": "angry", "mouth": "flat"},
+        "alert": {"eyes": "ring", "brows": "raised", "mouth": "o"},
+        "calm":  {"eyes": "dot", "brows": "flat", "mouth": "flat"},
+        "blink": {"eyes": "blink", "brows": "flat", "mouth": "flat"}
+      }
+    },
+    "spectator": {
+      "W": 0.43, "hh": 0.96, "bw": 0.68, "bh": 1.00, "leg": 1.14,
+      "coat": [0.09, 0.44, 0.32], "costume": "sweater_scarf",
+      "hair_style": "swoop", "hair_rgb": [0.050, 0.028, 0.022],
+      "hat": "bun", "hat_col": [0.050, 0.028, 0.022], "blush": true,
+      "faces": {
+        "laugh":  {"eyes": "happy", "brows": "raised", "mouth": "grin", "blush": true},
+        "normal": {"eyes": "dot", "brows": "flat", "mouth": "smile", "blush": true},
+        "shock":  {"eyes": "ring", "brows": "raised", "mouth": "o"},
+        "blink":  {"eyes": "blink", "brows": "flat", "mouth": "smile"}
+      }
+    },
+    "spectator_b": {
+      "W": 0.44, "hh": 0.96, "bw": 0.70, "bh": 1.02, "leg": 1.12,
+      "coat": [0.64, 0.22, 0.18], "costume": "sweater_scarf",
+      "hem_rgba": [236, 212, 166, 255], "scarf_rgba": [42, 86, 138, 255],
+      "hair_style": "spiky", "hair_rgb": [0.18, 0.08, 0.03], "hat": "none", "glasses": true,
+      "faces": {
+        "laugh":  {"eyes": "happy", "brows": "raised", "mouth": "grin"},
+        "normal": {"eyes": "dot", "brows": "flat", "mouth": "smile"},
+        "shock":  {"eyes": "ring", "brows": "raised", "mouth": "o"},
+        "blink":  {"eyes": "blink", "brows": "flat", "mouth": "smile"}
+      }
+    },
+    "spectator_c": {
+      "W": 0.45, "hh": 0.95, "bw": 0.74, "bh": 1.04, "leg": 1.10,
+      "coat": [0.68, 0.48, 0.12], "costume": "vest_suit", "accent_rgba": [36, 98, 56, 255],
+      "hair_style": "part_classic", "hair_rgb": [0.08, 0.06, 0.07], "hat": "none",
+      "faces": {
+        "laugh":  {"eyes": "happy", "brows": "raised", "mouth": "grin"},
+        "normal": {"eyes": "dot", "brows": "flat", "mouth": "smile"},
+        "shock":  {"eyes": "ring", "brows": "raised", "mouth": "o"},
+        "blink":  {"eyes": "blink", "brows": "flat", "mouth": "smile"}
+      }
+    }
+  }
+}

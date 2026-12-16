@@ -1,0 +1,35 @@
+[  0.0] What would happen if humans aged backwards?
+[  3.0] Age 100, birth.
+[  4.8] An old man climbs out of his--
+[  6.0] coffin and goes to the hospital, where he's cared for until he becomes
+[  9.0] healthier, stronger, and younger.
+[ 11.1] Age 90.
+[ 12.0] He lives in an old people's home, cared for day and night.
+[ 15.0] Age 80. He's healthy enough to move out and live on his own.
+[ 18.0] age 70. He gets his first job and starts
+[ 21.0] saving money for his childhood.
+[ 22.5] Age 60, he buys a house.
+[ 24.0] and gets a better job.
+[ 27.0] woman shows up demanding a divorce.
+[ 29.1] He has no idea.
+[ 30.0] who she is.
+[ 31.0] Age 40.
+[ 32.0] He blows his childhood save.
+[ 32.9] savings on a bright red sports car.
+[ 34.9] Age 30.
+[ 35.9] finally meets the woman who divorced him, falls in love, and
+[ 38.9] marries her.
+[ 39.9] Age 21.
+[ 40.9] He goes to university and
+[ 41.9] slowly starts forgetting what he already knows.
+[ 44.9] 18.
+[ 45.9] School starts with advanced math, then gets easy.
+[ 47.9] easier every year until he's learning basic addition and subtraction.
+[ 50.9] Age 13. Puberty happens backwards.
+[ 53.9] gets shorter and starts looking like a child, age 12.
+[ 56.9] His adult teeth are replaced by baby teeth.
+[ 59.9] School ends and nursery begins.
+[ 62.9] He forgets how to walk and talk and needs constant
+[ 65.9] Instant care again.
+[ 66.9] Age zero.
+[ 67.9] Death.

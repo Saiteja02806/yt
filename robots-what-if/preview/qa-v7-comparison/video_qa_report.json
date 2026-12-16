@@ -1,0 +1,10 @@
+{
+  "mp4": "robots-what-if/preview/robots_opening_v7_vs_ricks.mp4",
+  "duration_s": 3.4,
+  "decode_errors": 0,
+  "lufs": -13.8,
+  "true_peak_dbfs": -1.9,
+  "qa_strip": "robots-what-if/preview/qa-v7-comparison\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Journey"
+  short_description: "Follow a moving subject from departure to a revealing arrival"
+  default_prompt: "Use $viral-3d-journey to plan an original 3D short in this format for the separate explainer channel."

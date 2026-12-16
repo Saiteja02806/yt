@@ -1,0 +1,10 @@
+{
+  "mp4": "panic-lab/stamp-paper/boris-flip/final.mp4",
+  "duration_s": 6.708,
+  "decode_errors": 0,
+  "lufs": -15.4,
+  "true_peak_dbfs": -1.2,
+  "qa_strip": "panic-lab/stamp-paper/boris-flip\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

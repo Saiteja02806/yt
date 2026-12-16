@@ -1,0 +1,17 @@
+{
+  "frames": 1878,
+  "duration": 62.6,
+  "black": [],
+  "single_frame_cluster_flags": [],
+  "camera_active_share": 0.33211678832116787,
+  "camera_and_residual_movement_p50_p90": [
+    [
+      0.203,
+      1.01
+    ],
+    [
+      0.607,
+      3.262
+    ]
+  ]
+}

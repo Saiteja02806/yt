@@ -1,0 +1,1173 @@
+1
+00:00:00,400 --> 00:00:03,564
+In September 2026, an engineer
+at Binance,
+
+2
+00:00:03,604 --> 00:00:06,397
+the giant crypto exchange, is in
+a job interview.
+
+3
+00:00:06,437 --> 00:00:09,284
+The recruiter is all smiles.
+
+4
+00:00:09,328 --> 00:00:10,960
+Great profile. Great fit.
+
+5
+00:00:11,000 --> 00:00:13,386
+The next step? Just a small
+coding test.
+
+6
+00:00:13,426 --> 00:00:15,232
+Nothing big. Good company.
+
+7
+00:00:15,272 --> 00:00:18,240
+Good offer. Binance says someone
+claiming to be
+
+8
+00:00:18,280 --> 00:00:20,492
+the CEO even joins one of the
+calls.
+
+9
+00:00:20,532 --> 00:00:21,850
+There's just one problem.
+
+10
+00:00:21,890 --> 00:00:24,935
+According to Binance, the
+company doesn't exist.
+
+11
+00:00:25,735 --> 00:00:27,669
+Weeks later, on a Thursday
+afternoon,
+
+12
+00:00:27,709 --> 00:00:30,788
+a little after four, money
+starts leaving Binance.
+
+13
+00:00:31,099 --> 00:00:33,029
+One blockchain. Then another.
+
+14
+00:00:33,107 --> 00:00:36,132
+Then ten. About 20 minutes
+later,
+
+15
+00:00:36,172 --> 00:00:38,601
+roughly $6.3 billion is gone.
+
+16
+00:00:38,784 --> 00:00:41,171
+Blockchain analysts at TRM Labs
+call it the
+
+17
+00:00:41,211 --> 00:00:43,408
+biggest crypto theft ever
+recorded.
+
+18
+00:00:43,533 --> 00:00:45,931
+This is the story of how a
+coding test opened
+
+19
+00:00:45,971 --> 00:00:47,626
+the biggest vault in crypto,
+
+20
+00:00:47,666 --> 00:00:50,176
+and who was waiting on the other
+end of the call.
+
+21
+00:00:52,576 --> 00:00:55,795
+$6.3 billion is a hard number to
+feel.
+
+22
+00:00:55,838 --> 00:00:56,913
+So split it up.
+
+23
+00:00:56,953 --> 00:00:59,397
+If you shared it out to every
+person in America,
+
+24
+00:00:59,437 --> 00:01:01,751
+everyone would lose about $18.
+
+25
+00:01:01,794 --> 00:01:05,493
+In 20 minutes. The previous
+record was the Bybit hack,
+
+26
+00:01:05,533 --> 00:01:08,500
+in 2025. About $1.5 billion.
+
+27
+00:01:08,540 --> 00:01:10,589
+This one is roughly four Bybits.
+
+28
+00:01:10,629 --> 00:01:12,366
+And it didn't come out of one
+place.
+
+29
+00:01:12,406 --> 00:01:14,723
+It came out of ten blockchains
+at once.
+
+30
+00:01:14,763 --> 00:01:16,255
+Picture a bank with ten vaults,
+
+31
+00:01:16,295 --> 00:01:19,478
+and all ten doors swinging open
+in the same afternoon.
+
+32
+00:01:19,628 --> 00:01:22,061
+So how does money even sit
+somewhere it can be
+
+33
+00:01:22,101 --> 00:01:23,280
+grabbed that fast?
+
+34
+00:01:23,320 --> 00:01:25,288
+Exchanges keep part of their
+crypto in what's
+
+35
+00:01:25,328 --> 00:01:26,597
+called a hot wallet.
+
+36
+00:01:26,640 --> 00:01:28,958
+Think of it as the cash drawer
+at the front of the shop.
+
+37
+00:01:28,998 --> 00:01:32,127
+It's online, so customers can
+withdraw any time they like.
+
+38
+00:01:32,167 --> 00:01:34,724
+Open all day. Withdrawals on
+demand.
+
+39
+00:01:34,768 --> 00:01:36,098
+That's the convenience.
+
+40
+00:01:36,138 --> 00:01:37,421
+It's also the risk.
+
+41
+00:01:37,461 --> 00:01:39,058
+The thieves got the money out.
+
+42
+00:01:39,098 --> 00:01:40,568
+Keeping it turned out to be
+harder,
+
+43
+00:01:40,608 --> 00:01:42,646
+because a lot of it was
+stablecoins.
+
+44
+00:01:42,686 --> 00:01:43,807
+Digital dollars.
+
+45
+00:01:43,847 --> 00:01:46,113
+And the companies that issue
+them can freeze them.
+
+46
+00:01:46,157 --> 00:01:48,853
+Digital dollars, with an off
+switch.
+
+47
+00:01:49,003 --> 00:01:51,467
+Binance stopped deposits and
+withdrawals.
+
+48
+00:01:51,650 --> 00:01:53,352
+It said it would cover every
+loss,
+
+49
+00:01:53,392 --> 00:01:55,205
+and that user funds were safe.
+
+50
+00:01:55,702 --> 00:01:58,913
+Within days, blockchain
+analysts, and then the FBI,
+
+51
+00:01:58,953 --> 00:02:00,592
+were pointing at North Korea.
+
+52
+00:02:00,636 --> 00:02:02,009
+North Korea denies it.
+
+53
+00:02:02,134 --> 00:02:04,102
+But to understand how the door
+opened,
+
+54
+00:02:04,142 --> 00:02:06,459
+you need to meet the people who
+held the strings.
+
+55
+00:02:06,499 --> 00:02:08,894
+Because they had done this
+before.
+
+56
+00:02:09,494 --> 00:02:13,281
+February 2016. Dhaka.
+
+57
+00:02:14,034 --> 00:02:15,294
+Ten years before this hack,
+
+58
+00:02:15,334 --> 00:02:17,523
+hackers got inside Bangladesh's
+central bank
+
+59
+00:02:17,563 --> 00:02:19,868
+and sent orders to move
+close to $1 billion out
+
+60
+00:02:19,908 --> 00:02:21,203
+of its account in New York.
+
+61
+00:02:21,243 --> 00:02:23,522
+About $81 million got through.
+
+62
+00:02:23,647 --> 00:02:26,277
+The rest didn't, partly because
+of one word.
+
+63
+00:02:26,317 --> 00:02:28,715
+A $20 million transfer was
+addressed to a
+
+64
+00:02:28,755 --> 00:02:30,441
+Sri Lankan fandation.
+
+65
+00:02:30,682 --> 00:02:33,947
+Fandation. That's not how you
+spell foundation.
+
+66
+00:02:34,699 --> 00:02:37,248
+The routing bank, Deutsche Bank,
+asked questions,
+
+67
+00:02:37,288 --> 00:02:39,276
+and that transfer was stopped.
+
+68
+00:02:39,587 --> 00:02:40,302
+Two years later,
+
+69
+00:02:40,342 --> 00:02:42,879
+the FBI traced the heist to
+North Korean hackers,
+
+70
+00:02:42,919 --> 00:02:45,128
+the group known as Lazarus.
+
+71
+00:02:45,278 --> 00:02:49,692
+March 2022. Six years on, the
+biggest prizes are in crypto.
+
+72
+00:02:49,818 --> 00:02:52,889
+According to The Block, a senior
+engineer at Sky Mavis,
+
+73
+00:02:52,929 --> 00:02:55,048
+the company behind the game
+Axie Infinity,
+
+74
+00:02:55,088 --> 00:02:57,869
+applied for a job at a company
+that didn't exist.
+
+75
+00:02:57,909 --> 00:02:59,448
+Several rounds of interviews.
+
+76
+00:02:59,488 --> 00:03:01,666
+A very generous offer.
+
+77
+00:03:01,706 --> 00:03:05,300
+And an offer letter that was
+really a file disguised as a
+PDF.
+
+78
+00:03:05,340 --> 00:03:07,943
+A dream offer. With a lot of
+zeros.
+
+79
+00:03:08,126 --> 00:03:09,979
+The attackers drained more than
+half a billion
+
+80
+00:03:10,019 --> 00:03:11,581
+dollars from the Ronin bridge.
+
+81
+00:03:11,621 --> 00:03:14,317
+The US Treasury tied the theft
+to Lazarus.
+
+82
+00:03:14,467 --> 00:03:17,361
+February 2025. Then Bybit.
+
+83
+00:03:17,486 --> 00:03:20,348
+Attackers got into a developer's
+computer at a wallet
+
+84
+00:03:20,388 --> 00:03:22,693
+software company and slipped
+into a routine
+
+85
+00:03:22,733 --> 00:03:25,209
+transfer between Bybit's own
+wallets.
+
+86
+00:03:25,253 --> 00:03:29,068
+About $1.5 billion, the record
+until now.
+
+87
+00:03:29,108 --> 00:03:32,086
+The FBI named the unit behind
+it: TraderTraitor,
+
+88
+00:03:32,126 --> 00:03:34,281
+part of North Korea's hacking
+operation.
+
+89
+00:03:34,321 --> 00:03:37,276
+See the pattern? Often, they
+don't break the code.
+
+90
+00:03:37,316 --> 00:03:39,459
+They go for the people who hold
+the keys.
+
+91
+00:03:39,499 --> 00:03:41,649
+Not the code. The people.
+
+92
+00:03:41,799 --> 00:03:44,762
+It's so consistent the FBI put
+out a warning about it.
+
+93
+00:03:44,806 --> 00:03:46,484
+In September 2024,
+
+94
+00:03:46,524 --> 00:03:48,992
+it said North Korean hackers
+were targeting people
+
+95
+00:03:49,032 --> 00:03:51,697
+who work in crypto with fake job
+offers and
+
+96
+00:03:51,737 --> 00:03:53,516
+pre-employment coding tests.
+
+97
+00:03:53,560 --> 00:03:56,596
+So by 2026, the playbook was
+public.
+
+98
+00:03:56,636 --> 00:03:57,974
+And it still worked.
+
+99
+00:03:58,574 --> 00:04:00,759
+Binance's own account starts in
+June.
+
+100
+00:04:00,884 --> 00:04:03,004
+An engineer on its wallet team
+goes looking for
+
+101
+00:04:03,044 --> 00:04:04,382
+an AI coding tool.
+
+102
+00:04:04,623 --> 00:04:07,416
+In the search results is an
+installer for Homebrew,
+
+103
+00:04:07,456 --> 00:04:09,571
+a popular tool for programmers.
+
+104
+00:04:09,813 --> 00:04:12,021
+Binance says it had been
+tampered with.
+
+105
+00:04:12,204 --> 00:04:15,249
+Next. Next. Next. Done.
+
+106
+00:04:15,432 --> 00:04:18,906
+Binance says it replaced the
+laptop and reset the passwords.
+
+107
+00:04:19,089 --> 00:04:21,530
+New laptop. New passwords.
+
+108
+00:04:21,771 --> 00:04:24,738
+But Binance also says
+information about that engineer,
+
+109
+00:04:24,778 --> 00:04:27,849
+and about colleagues on the
+wallet team, was already out.
+
+110
+00:04:27,889 --> 00:04:29,378
+You can change a password.
+
+111
+00:04:29,422 --> 00:04:31,282
+You can't change who you work
+with.
+
+112
+00:04:31,432 --> 00:04:35,038
+September 2026. Three months
+later,
+
+113
+00:04:35,078 --> 00:04:37,100
+a different engineer gets a
+message.
+
+114
+00:04:37,225 --> 00:04:40,189
+Binance executives have said it
+came through LinkedIn.
+
+115
+00:04:40,232 --> 00:04:42,096
+It's friendly. Flattering.
+
+116
+00:04:42,136 --> 00:04:44,140
+A new role, a great fit.
+
+117
+00:04:44,180 --> 00:04:46,632
+The kind of message anyone would
+want to answer.
+
+118
+00:04:46,676 --> 00:04:49,678
+Binance says the fake company
+had a fake HR person,
+
+119
+00:04:49,718 --> 00:04:52,789
+who shared personal social media
+posts to seem real.
+
+120
+00:04:52,829 --> 00:04:54,508
+Then a second interview.
+
+121
+00:04:54,548 --> 00:04:58,072
+With the CEO. Next step: a quick
+coding task.
+
+122
+00:04:58,112 --> 00:04:59,918
+The task came with a file.
+
+123
+00:04:59,958 --> 00:05:02,089
+Binance says the file carried
+malware that ran
+
+124
+00:05:02,129 --> 00:05:03,529
+the moment it was installed,
+
+125
+00:05:03,569 --> 00:05:06,559
+and slipped past the security
+software watching the laptop.
+
+126
+00:05:06,599 --> 00:05:09,067
+It's a job interview where the
+test paper copies
+
+127
+00:05:09,107 --> 00:05:13,037
+your house keys. And remember
+the FBI's warning from 2024?
+
+128
+00:05:13,077 --> 00:05:14,512
+A pre-employment test.
+
+129
+00:05:14,552 --> 00:05:17,561
+Unfamiliar code. It was all on
+the list.
+
+130
+00:05:17,711 --> 00:05:19,680
+Binance says that on October 20,
+
+131
+00:05:19,720 --> 00:05:21,932
+the attackers used that infected
+computer,
+
+132
+00:05:21,972 --> 00:05:24,370
+and Binance's own internal AI
+tools,
+
+133
+00:05:24,410 --> 00:05:26,843
+to reach two more engineers'
+machines and find a
+
+134
+00:05:26,883 --> 00:05:28,081
+deployment token.
+
+135
+00:05:28,485 --> 00:05:30,929
+Think of it as a staff pass to
+the server room.
+
+136
+00:05:30,969 --> 00:05:33,425
+A tool built to help Binance's
+own staff,
+
+137
+00:05:33,465 --> 00:05:35,593
+now helping the intruders find
+their way.
+
+138
+00:05:36,089 --> 00:05:38,220
+Binance's CEO, Richard Teng,
+
+139
+00:05:38,260 --> 00:05:39,857
+later said the attacker even
+used a
+
+140
+00:05:39,897 --> 00:05:42,283
+self-destruct mechanism that
+wiped their tools
+
+141
+00:05:42,323 --> 00:05:43,499
+and their tracks.
+
+142
+00:05:43,649 --> 00:05:46,361
+From here, the story is written
+on the blockchain,
+
+143
+00:05:46,401 --> 00:05:48,249
+where every move is public.
+
+144
+00:05:48,432 --> 00:05:50,099
+TRM Labs traced it.
+
+145
+00:05:50,139 --> 00:05:51,748
+On the morning of the 28th,
+
+146
+00:05:51,788 --> 00:05:54,197
+three small payments from
+Tornado Cash,
+
+147
+00:05:54,237 --> 00:05:56,705
+a crypto blender that hides
+where money came from,
+
+148
+00:05:56,745 --> 00:05:59,232
+topped up the wallet the
+attackers would work from.
+
+149
+00:05:59,276 --> 00:06:00,513
+Early on the 29th,
+
+150
+00:06:00,553 --> 00:06:03,078
+the attackers tested their code
+on two wallets.
+
+151
+00:06:03,118 --> 00:06:04,990
+Then they rehearsed it on a
+third.
+
+152
+00:06:05,034 --> 00:06:06,802
+Once more. From the top.
+
+153
+00:06:06,985 --> 00:06:08,013
+Four hours later,
+
+154
+00:06:08,053 --> 00:06:10,625
+the same code went onto a
+Binance hot wallet.
+
+155
+00:06:10,665 --> 00:06:12,549
+A rehearsal. Like a play.
+
+156
+00:06:12,674 --> 00:06:15,242
+And the curtain went up at 4:05.
+
+157
+00:06:16,042 --> 00:06:18,788
+At 4:05, TRM Labs says,
+
+158
+00:06:18,828 --> 00:06:21,911
+five Binance wallets on the XRP
+Ledger empty into
+
+159
+00:06:21,951 --> 00:06:24,396
+a single address. Then Solana.
+
+160
+00:06:24,436 --> 00:06:27,550
+Then Optimism. At 4:20, Bitcoin.
+
+161
+00:06:27,675 --> 00:06:30,839
+One transfer worth about
+$1.5 billion.
+
+162
+00:06:30,879 --> 00:06:34,354
+That one transfer is the size of
+the entire previous record.
+
+163
+00:06:35,154 --> 00:06:38,175
+On Ethereum, they do something
+cleverer.
+
+164
+00:06:38,579 --> 00:06:41,047
+One transaction arrives carrying
+50 pre-signed
+
+165
+00:06:41,087 --> 00:06:46,000
+permissions, using a feature
+called EIP-7702.
+
+166
+00:06:46,404 --> 00:06:48,709
+Picture 50 signed permission
+slips that let a
+
+167
+00:06:48,749 --> 00:06:50,261
+stranger drive the wallet.
+
+168
+00:06:50,386 --> 00:06:53,744
+To the wallet, 50 signed slips
+looked perfectly legit.
+
+169
+00:06:53,869 --> 00:06:55,222
+According to Chainalysis,
+
+170
+00:06:55,262 --> 00:06:57,986
+that let the wallet run the
+attackers' own code.
+
+171
+00:06:58,026 --> 00:07:00,013
+Then they told it to send
+everything out.
+
+172
+00:07:01,114 --> 00:07:04,297
+3 minutes and 24 seconds later,
+it did.
+
+173
+00:07:04,701 --> 00:07:05,787
+By TRM's count,
+
+174
+00:07:05,827 --> 00:07:10,648
+Ethereum alone would give up
+nearly $3.8 billion.
+
+175
+00:07:10,798 --> 00:07:13,738
+On the other nine blockchains,
+there was no trick at all.
+
+176
+00:07:13,817 --> 00:07:16,362
+Just normal, signed transfers.
+
+177
+00:07:16,673 --> 00:07:18,943
+TRM's read is that the attackers
+had reached the
+
+178
+00:07:18,983 --> 00:07:21,648
+system that signs Binance's
+transactions.
+
+179
+00:07:21,688 --> 00:07:23,900
+In other words, they weren't
+picking locks.
+
+180
+00:07:23,940 --> 00:07:26,091
+They had the stamp that says
+approved.
+
+181
+00:07:27,691 --> 00:07:29,296
+Now the thieves had a problem.
+
+182
+00:07:29,374 --> 00:07:31,920
+A lot of what they'd taken was
+stablecoins.
+
+183
+00:07:31,963 --> 00:07:34,269
+And stablecoins come with an off
+switch.
+
+184
+00:07:34,309 --> 00:07:36,308
+And someone was about to flip
+it.
+
+185
+00:07:36,433 --> 00:07:39,656
+So they ran. Chainalysis says
+they swapped
+
+186
+00:07:39,696 --> 00:07:42,953
+$325 million of stablecoins for
+Ether,
+
+187
+00:07:42,993 --> 00:07:45,852
+and got about $285 million back.
+
+188
+00:07:46,349 --> 00:07:49,060
+They paid $40 million just to be
+fast.
+
+189
+00:07:49,100 --> 00:07:53,515
+At 5:14, according to
+Chainalysis, the freezes began.
+
+190
+00:07:53,918 --> 00:07:58,170
+Freeze. Freeze. Wallet after
+wallet, frozen.
+
+191
+00:07:58,320 --> 00:08:02,792
+TRM counts about $1.77 billion
+of Tether frozen,
+
+192
+00:08:02,836 --> 00:08:06,647
+and about $825 million of
+Circle's USDC.
+
+193
+00:08:07,260 --> 00:08:09,577
+By November 3, Chainalysis
+counted about
+
+194
+00:08:09,617 --> 00:08:11,701
+$2.8 billion frozen in total.
+
+195
+00:08:11,741 --> 00:08:14,612
+Close to half of everything
+stolen, stuck in place.
+
+196
+00:08:14,737 --> 00:08:16,717
+Binance shut deposits and
+withdrawals,
+
+197
+00:08:16,757 --> 00:08:19,465
+and said it would cover every
+loss.
+
+198
+00:08:21,065 --> 00:08:23,459
+So who was on the other end of
+that job interview?
+
+199
+00:08:23,770 --> 00:08:27,418
+TRM Labs said, with high
+confidence, TraderTraitor.
+
+200
+00:08:27,462 --> 00:08:30,077
+The same unit the FBI blamed for
+Bybit.
+
+201
+00:08:30,481 --> 00:08:32,972
+Chainalysis said its strongest
+clue was watching
+
+202
+00:08:33,012 --> 00:08:35,573
+the stolen Binance money mix, in
+real time,
+
+203
+00:08:35,613 --> 00:08:38,661
+with money from a hack of
+another exchange, Bitget,
+
+204
+00:08:38,701 --> 00:08:39,818
+a month earlier.
+
+205
+00:08:40,059 --> 00:08:42,481
+That one had already been tied
+to North Korea.
+
+206
+00:08:42,521 --> 00:08:46,087
+That weekend, the FBI and the
+Secret Service said it publicly.
+
+207
+00:08:46,212 --> 00:08:48,808
+TraderTraitor. And they asked
+the whole industry to
+
+208
+00:08:48,848 --> 00:08:51,404
+block the wallets used to
+launder the money.
+
+209
+00:08:51,554 --> 00:08:53,170
+No one has been charged.
+
+210
+00:08:53,214 --> 00:08:55,763
+The FBI has not named any
+individuals.
+
+211
+00:08:55,803 --> 00:08:57,280
+North Korea denies it.
+
+212
+00:08:58,032 --> 00:09:00,605
+On November 3, senior official
+Kim Yo Jong
+
+213
+00:09:00,645 --> 00:09:03,112
+called the accusation, in state
+media,
+
+214
+00:09:03,152 --> 00:09:05,234
+a grave political provocation.
+
+215
+00:09:05,312 --> 00:09:08,337
+And the money? As of the next
+morning,
+
+216
+00:09:08,377 --> 00:09:12,513
+TRM counted about $2.4 billion
+still in the attackers' hands.
+
+217
+00:09:12,638 --> 00:09:14,452
+The part with no off switch.
+
+218
+00:09:14,693 --> 00:09:17,033
+Elliptic has since reported
+North Korea turning
+
+219
+00:09:17,073 --> 00:09:19,154
+it into meme coins to launder
+it.
+
+220
+00:09:19,954 --> 00:09:21,791
+So where does this reach you?
+
+221
+00:09:21,916 --> 00:09:23,246
+If you had money on Binance,
+
+222
+00:09:23,286 --> 00:09:25,390
+your withdrawals were paused for
+a few days.
+
+223
+00:09:25,515 --> 00:09:27,550
+They reopened on November 1.
+
+224
+00:09:27,675 --> 00:09:31,350
+Binance says it has since put
+back 98% of the stolen tokens.
+
+225
+00:09:31,390 --> 00:09:33,370
+That figure is Binance's own
+claim.
+
+226
+00:09:33,410 --> 00:09:35,332
+But the bigger lesson isn't
+about crypto.
+
+227
+00:09:35,372 --> 00:09:36,710
+It's about job hunting.
+
+228
+00:09:36,835 --> 00:09:38,432
+You don't need to work at
+Binance to get a
+
+229
+00:09:38,472 --> 00:09:39,628
+message like that one.
+
+230
+00:09:39,668 --> 00:09:42,724
+And the FBI has already listed
+the warning signs.
+
+231
+00:09:42,874 --> 00:09:44,715
+A job offer out of nowhere,
+
+232
+00:09:44,755 --> 00:09:47,695
+with unusually high pay and no
+haggling.
+
+233
+00:09:47,820 --> 00:09:51,135
+A test that asks you to run code
+you don't recognize.
+
+234
+00:09:51,175 --> 00:09:53,469
+A recruiter who wants you on a
+different app,
+
+235
+00:09:53,509 --> 00:09:56,046
+or needs you to install special
+software just
+
+236
+00:09:56,086 --> 00:09:59,517
+for a video call. The FBI's
+advice is simple.
+
+237
+00:09:59,557 --> 00:10:02,164
+Check who you're talking to
+through a separate channel.
+
+238
+00:10:02,204 --> 00:10:05,063
+And never run a stranger's test
+on a work computer.
+
+239
+00:10:05,246 --> 00:10:08,805
+If a recruiter's first gift is a
+file to run, it's not a job.
+
+240
+00:10:08,845 --> 00:10:10,102
+It's a door.
+
+241
+00:10:10,902 --> 00:10:12,754
+Binance says it has rebuilt the
+affected
+
+242
+00:10:12,794 --> 00:10:15,413
+wallet systems and its internal
+AI tools,
+
+243
+00:10:15,453 --> 00:10:19,070
+replaced devices, and plans an
+independent security review.
+
+244
+00:10:19,110 --> 00:10:21,218
+It has promised a full technical
+report once
+
+245
+00:10:21,258 --> 00:10:22,712
+the investigations end.
+
+246
+00:10:22,837 --> 00:10:25,917
+Nobody has been charged, and the
+money is still moving.
+
+247
+00:10:26,067 --> 00:10:28,012
+Great profile. Great fit.
+
+248
+00:10:28,052 --> 00:10:29,796
+Just a small coding test.
+
+249
+00:10:29,922 --> 00:10:32,107
+Not the code. The people.
+
+250
+00:10:32,232 --> 00:10:35,315
+$6.3 billion. Ten blockchains.
+
+251
+00:10:35,355 --> 00:10:38,438
+20 minutes. And according to
+Binance,
+
+252
+00:10:38,478 --> 00:10:41,731
+it started with a message any of
+us would be happy to get.

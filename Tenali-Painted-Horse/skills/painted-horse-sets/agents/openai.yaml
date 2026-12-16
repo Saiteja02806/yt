@@ -1,0 +1,4 @@
+interface:
+  display_name: "Painted Horse Sets"
+  short_description: "Recreate the Tenali court and painting studio"
+  default_prompt: "Use $painted-horse-sets to recreate the two rooms and verify the hidden horse reveal from my supplied Three.js folder."

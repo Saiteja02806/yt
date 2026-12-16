@@ -1,0 +1,114 @@
+{
+ "bed_city": [
+  "busy city sidewalk ambience, many footsteps, light distant traffic, daytime, no music, no speech",
+  8
+ ],
+ "servo_sync": [
+  "many small robot heads turning at the same moment, synchronized servo motor whirr, crisp mechanical, short",
+  1.0
+ ],
+ "screens_on": [
+  "several robot face screens powering on at once, bright digital power-up chime chord, clean electronic",
+  1.0
+ ],
+ "crowd_murmur": [
+  "huge open-air crowd murmur mixed with soft robotic hums and beeps, wide and distant, no music",
+  8
+ ],
+ "counter_roll": [
+  "fast digital counter numbers rolling up quickly, rapid electronic ticking, accelerating",
+  1.6
+ ],
+ "counter_lock": [
+  "digital scoreboard number locking in place, solid electronic confirm thump",
+  0.8
+ ],
+ "bed_hum": [
+  "large electrical substation hum at night, steady low buzz of power lines, no music",
+  8
+ ],
+ "meter_slam": [
+  "heavy electric power meter needle slamming to the maximum, loud electrical zap with a metal clank",
+  1.2
+ ],
+ "spark_crackle": [
+  "electric sparks crackling and fizzing from overloaded equipment, short burst",
+  1.2
+ ],
+ "charge_rise": [
+  "many robots charging, rising electronic whine building up in pitch, power load increasing",
+  3.5
+ ],
+ "warning_beep": [
+  "single electronic warning alarm beep from a control panel, urgent",
+  0.8
+ ],
+ "bed_night_city": [
+  "quiet night city ambience, distant traffic, faint wind, no music",
+  8
+ ],
+ "power_down": [
+  "city power grid shutting down, deep electrical thunk with a fading low hum, lights going out",
+  1.6
+ ],
+ "bed_factory": [
+  "robot factory assembly line ambience, rhythmic machine clanks, pneumatic hiss, conveyor belt rolling, no music",
+  10
+ ],
+ "robot_happy": [
+  "friendly robot happy two-tone beep, cute but clean electronic, short",
+  0.6
+ ],
+ "clock_fast": [
+  "wall clock ticking very fast like a time-lapse, mechanical ticks speeding",
+  2.6
+ ],
+ "paper_slide": [
+  "paper envelope sliding across a wooden table then dropping to the floor, foley",
+  1.2
+ ],
+ "paper_flutter": [
+  "many calendar pages tearing off and fluttering away in the air, paper foley",
+  1.4
+ ],
+ "cash_ching": [
+  "single old cash register drawer ching bell, crisp",
+  0.8
+ ],
+ "bed_shop": [
+  "small shop interior ambience, soft room tone, faint street outside, no music",
+  6
+ ],
+ "shoulder_tap": [
+  "two light taps on a person's shoulder, soft cloth and metal finger foley",
+  0.6
+ ],
+ "bed_office": [
+  "quiet modern office ambience, many keyboards typing steadily, air conditioning hum, no speech, no music",
+  8
+ ],
+ "bed_idle": [
+  "quiet calm street on a slow afternoon, a few birds, distant faint traffic, nobody talking, no music",
+  8
+ ],
+ "sizzle": [
+  "food sizzling in a frying pan on a stove, steady cooking sound",
+  2.0
+ ],
+ "chair_spin": [
+  "empty office swivel chair spinning slowly, soft squeaky creak",
+  1.6
+ ],
+ "book_close": [
+  "hardcover school book closed shut on a wooden desk, soft solid thud",
+  0.7
+ ],
+ "music_act1": [
+  "curious futuristic documentary underscore, pulsing synth bass, light electronic percussion, bright plucked synth arpeggio, wonder and slight tension, steady 110 bpm, seamless loop, no vocals",
+  22
+ ],
+ "music_act2": [
+  "slow melancholic ambient underscore, warm low synth pad, sparse soft piano notes, empty and thoughtful mood, 70 bpm, seamless loop, no vocals",
+  16
+ ]
+}

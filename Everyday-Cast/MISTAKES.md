@@ -1,0 +1,3 @@
+EC-01 | 2026-12-16 | First board showed helmet across brows, facial shadows, clipped side and occluded back views. Full sphere, accessory shadows and a fixed camera target behind a wall caused these. Changed shell, lighting and tracking. OPEN. Inspect all views including rear silhouettes.
+EC-01 follow-up | 2026-12-16 | Rear view revealed hair crossing the helmet edge and the lineup caught a blink. Reduced hair volume under helmet, changed sheet timing, check rear rim and faces.
+EC-01 verification | 2026-12-16 | Final RTX views show clear helmet and six rear silhouettes. Widened six-person spacing after overlapping hands in group view. Checked revised lineup. 3496 stance comparisons passed. Silent demo decoded without errors, loudness unavailable.

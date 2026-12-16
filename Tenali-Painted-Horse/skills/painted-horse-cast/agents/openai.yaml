@@ -1,0 +1,4 @@
+interface:
+  display_name: "Painted Horse Cast"
+  short_description: "Recreate the Tenali wooden court characters"
+  default_prompt: "Use $painted-horse-cast to recreate the five characters and check their silhouettes from my supplied Three.js folder."

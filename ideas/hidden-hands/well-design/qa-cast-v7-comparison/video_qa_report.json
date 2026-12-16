@@ -1,0 +1,10 @@
+{
+  "mp4": "ideas/hidden-hands/well-design/well_cast_before_after_v7.mp4",
+  "duration_s": 12.7,
+  "decode_errors": 0,
+  "lufs": -15.1,
+  "true_peak_dbfs": -1.8,
+  "qa_strip": "ideas/hidden-hands/well-design/qa-cast-v7-comparison\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

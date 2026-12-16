@@ -1,0 +1,4 @@
+interface:
+  display_name: "Everyday Motion"
+  short_description: "Animate everyday walks and reactions"
+  default_prompt: "Use $everyday-motion to stage a greeting and check the walk in my supplied Three.js project."

@@ -1,0 +1,39 @@
+{
+  "input": "C:\\Users\\chund\\Downloads\\twitter_media_harvest\\notmad42-2131024150592729533-01.mp4",
+  "sha256": "f675a8c765673cbfc6b8a679d281f1b43267ec4fd1cb038f7beb36f766b33739",
+  "width": 1080,
+  "height": 1920,
+  "avg_frame_rate": "24/1",
+  "duration": "10.041667",
+  "nb_frames": "241",
+  "disposition": {
+    "default": 1,
+    "dub": 0,
+    "original": 0,
+    "comment": 0,
+    "lyrics": 0,
+    "karaoke": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "visual_impaired": 0,
+    "clean_effects": 0,
+    "attached_pic": 0,
+    "timed_thumbnails": 0,
+    "non_diegetic": 0,
+    "captions": 0,
+    "descriptions": 0,
+    "metadata": 0,
+    "dependent": 0,
+    "still_image": 0,
+    "multilayer": 0
+  },
+  "tags": {
+    "language": "und",
+    "handler_name": "X-Qaptuur muxer",
+    "encoder": "Lavc62.28.102 libx264"
+  },
+  "decoded_frames": 241,
+  "native_sheets": 6,
+  "overview_frames": 21,
+  "transition_candidates": 2
+}

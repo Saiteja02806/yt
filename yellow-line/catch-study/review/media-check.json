@@ -1,0 +1,32 @@
+[
+  {
+    "name": "trolley-catch-three.mp4",
+    "frames": 120,
+    "minimum_mean_luma": 144.62,
+    "isolated_flash_flags": [],
+    "dimensions": [
+      576,
+      1024
+    ]
+  },
+  {
+    "name": "trolley-catch-cycles.mp4",
+    "frames": 120,
+    "minimum_mean_luma": 106.86,
+    "isolated_flash_flags": [],
+    "dimensions": [
+      576,
+      1024
+    ]
+  },
+  {
+    "name": "trolley-catch-comparison.mp4",
+    "frames": 120,
+    "minimum_mean_luma": 60.88,
+    "isolated_flash_flags": [],
+    "dimensions": [
+      1920,
+      1080
+    ]
+  }
+]

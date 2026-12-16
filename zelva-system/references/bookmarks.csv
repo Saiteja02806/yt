@@ -1,0 +1,62 @@
+source_id,frame,pts_seconds,sheet,row,column,observed_beat
+arena,0,0.000000,archive/arena/native/frames-001.jpg,1,1,Opening animal silhouette
+arena,180,7.507500,archive/arena/native/frames-004.jpg,5,5,Eye and fur-mark close-up
+arena,551,22.981292,archive/arena/native/frames-012.jpg,3,8,Pink transport crate beneath keeper with legs visible
+arena,767,31.990292,archive/arena/native/frames-016.jpg,6,8,Gate and wall depth
+arena,1678,69.986583,archive/arena/native/frames-035.jpg,6,7,Wide landmark and scale
+arena,2194,91.508083,archive/arena/native/frames-046.jpg,5,3,Night room layout
+arena,2589,107.982875,archive/arena/native/frames-054.jpg,6,6,Return to low animal close-up
+arena,2752,114.781333,archive/arena/native/frames-058.jpg,3,1,Late animal pair against sunset
+arena,2755,114.906458,archive/arena/native/frames-058.jpg,3,4,Encoded black tail
+spy,0,0.000000,archive/spy/native/frames-001.jpg,1,1,Fringe and red/gold identity
+spy,84,3.503500,archive/spy/native/frames-002.jpg,5,5,Procession scale and aisle depth
+spy,168,7.007000,archive/spy/native/frames-004.jpg,4,1,Closer framing after the aisle wide
+spy,444,18.518500,archive/spy/native/frames-010.jpg,2,5,Costume and head silhouette contrast
+spy,611,25.483792,archive/spy/native/frames-013.jpg,5,4,Reclining ruler under purple blanket
+spy,1103,46.004292,archive/spy/native/frames-023.jpg,6,8,Broad sleeve arc and warm court
+spy,1223,51.009292,archive/spy/native/frames-026.jpg,3,8,Wide two-character court composition
+spy,1487,62.020292,archive/spy/native/frames-031.jpg,6,8,Receding night corridor
+spy,2158,90.006583,archive/spy/native/frames-045.jpg,6,7,Warm columns frame the ruler
+spy,2482,103.520083,archive/spy/native/frames-052.jpg,5,3,Outdoor portrait with soft background
+spy,2511,104.729625,archive/spy/native/frames-053.jpg,2,8,Closing portrait
+gold,0,0.000000,archive/gold/native/frames-001.jpg,1,1,Merchant and shop colors
+gold,84,3.500000,archive/gold/native/frames-002.jpg,5,5,Timber storefront location
+gold,276,11.500000,archive/gold/native/frames-006.jpg,5,5,Framed reactions through windows
+gold,324,13.500000,archive/gold/native/frames-007.jpg,5,5,Hand at pocket
+gold,360,15.000000,archive/gold/native/frames-008.jpg,4,1,Bottle display
+gold,792,33.000000,archive/gold/native/frames-017.jpg,4,1,Doorway and street scale
+gold,1176,49.000000,archive/gold/native/frames-025.jpg,4,1,Stream of gold dust piles up in palm
+gold,1572,65.500000,archive/gold/native/frames-033.jpg,5,5,Cool river geography
+gold,2076,86.500000,archive/gold/native/frames-044.jpg,2,5,Selling price insert
+gold,2100,87.500000,archive/gold/native/frames-044.jpg,5,5,Purchase cost insert
+gold,2403,100.125000,archive/gold/native/frames-051.jpg,1,4,Closing merchant and pan
+garage,0,0.000000,archive/garage/native/frames-001.jpg,1,1,Opening identity and cool exterior
+garage,72,3.003000,archive/garage/native/frames-002.jpg,4,1,Garage layout and warm key
+garage,108,4.504500,archive/garage/native/frames-003.jpg,2,5,Fast reaction and framing change
+garage,755,31.489792,archive/garage/native/frames-016.jpg,5,4,Low line and hard threshold
+garage,1055,44.002292,archive/garage/native/frames-022.jpg,6,8,Return to garage landmark
+garage,1451,60.518792,archive/garage/native/frames-031.jpg,2,4,Phone becomes focal point
+garage,1534,63.980583,archive/garage/native/frames-032.jpg,6,7,Rear view of recipient with garage photo on phone
+garage,2278,95.011583,archive/garage/native/frames-048.jpg,3,7,Screen evidence insert
+garage,2470,103.019583,archive/garage/native/frames-052.jpg,3,7,Close portrait under cool prison light
+garage,2568,107.107000,archive/garage/native/frames-054.jpg,4,1,Closing cell composition
+western,0,0.000000,archive/western/native/frames-001.jpg,1,1,Black hat against warm sky
+western,120,5.000000,archive/western/native/frames-003.jpg,4,1,Color and size switch to young lead
+western,264,11.000000,archive/western/native/frames-006.jpg,4,1,Older face in hat against warm sky and doorway
+western,816,34.000000,archive/western/native/frames-018.jpg,1,1,Outfit change and stable hair color
+western,1080,45.000000,archive/western/native/frames-023.jpg,4,1,Warm doorway within dark facade
+western,1452,60.500000,archive/western/native/frames-031.jpg,2,5,Interior action and abrupt change of scale
+western,2088,87.000000,archive/western/native/frames-044.jpg,4,1,Wide shows room hierarchy
+western,2400,100.000000,archive/western/native/frames-051.jpg,1,1,Stadium and mascot after time jump
+western,2436,101.500000,archive/western/native/frames-051.jpg,5,5,Closer framing keeps the mascot motif readable
+western,2532,105.500000,archive/western/native/frames-053.jpg,5,5,Last mascot image
+palace,0,0.000000,archive/palace/native/frames-001.jpg,1,1,Throne opening and directional lattice light
+palace,24,1.000000,archive/palace/native/frames-001.jpg,4,1,Ruler already upright before raised gesture
+palace,48,2.000000,archive/palace/native/frames-002.jpg,1,1,Gesture in front of fixed disc
+palace,61,2.541667,archive/palace/native/frames-002.jpg,2,6,Candidate boundary during refocus
+palace,69,2.875000,archive/palace/native/frames-002.jpg,3,6,Candidate boundary during foreground pass
+palace,84,3.500000,archive/palace/native/frames-002.jpg,5,5,Carpet guides the eye into depth
+palace,132,5.500000,archive/palace/native/frames-003.jpg,5,5,Turquoise pool and warm court
+palace,156,6.500000,archive/palace/native/frames-004.jpg,2,5,Foreground gesture directs eye upward
+palace,204,8.500000,archive/palace/native/frames-005.jpg,2,5,Circular gold detail
+palace,240,10.000000,archive/palace/native/frames-006.jpg,1,1,Final metallic contact detail

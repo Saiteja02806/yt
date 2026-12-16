@@ -1,0 +1,11 @@
+  0.00-  0.50s  shot 01  FLICKER (fix)                                        dense  127 / all  168 px  region x5-248 y18-454 of 270x480  -> t000.0_shot01.png
+  7.00-  7.50s  shot 04  FLICKER (fix)                                        dense   73 / all  168 px  region x111-214 y161-315 of 270x480  -> t007.0_shot04.png
+  7.50-  8.00s  shot 04  FLICKER (fix)                                        dense  235 / all  318 px  region x91-185 y186-296 of 270x480  -> t007.5_shot04.png
+  8.00-  8.50s  shot 04  FLICKER (fix)                                        dense  136 / all  241 px  region x60-189 y162-319 of 270x480  -> t008.0_shot04.png
+  9.50- 10.00s  shot 05  FLICKER (fix)                                        dense  206 / all  214 px  region x0-85 y318-389 of 270x480  -> t009.5_shot05.png
+ 10.00- 10.50s  shot 05  FLICKER (fix)                                        dense  136 / all  151 px  region x0-70 y323-394 of 270x480  -> t010.0_shot05.png
+ 10.50- 11.00s  shot 05  FLICKER (fix)                                        dense  173 / all  184 px  region x0-78 y330-396 of 270x480  -> t010.5_shot05.png
+ 12.00- 12.50s  shot 06  FLICKER (fix)                                        dense   30 / all   39 px  region x163-183 y415-433 of 270x480  -> t012.0_shot06.png
+ 13.00- 13.50s  shot 07  FLICKER (fix)                                        dense  847 / all  916 px  region x47-209 y220-478 of 270x480  -> t013.0_shot07.png
+ 13.50- 14.00s  shot 07  FLICKER (fix)                                        dense  775 / all  816 px  region x87-202 y220-341 of 270x480  -> t013.5_shot07.png
+ 14.00- 14.30s  shot 07  FLICKER (fix)                                        dense  290 / all  308 px  region x87-227 y226-349 of 270x480  -> t014.0_shot07.png

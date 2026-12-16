@@ -1,0 +1,10 @@
+{
+  "mp4": "3d-format-lab/water-main-v3/final.mp4",
+  "duration_s": 5.0,
+  "decode_errors": 0,
+  "lufs": -13.9,
+  "true_peak_dbfs": -2.6,
+  "qa_strip": "3d-format-lab/water-main-v3\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

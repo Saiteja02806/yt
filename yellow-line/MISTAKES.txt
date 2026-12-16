@@ -1,0 +1,166 @@
+YELLOW-LINE-20261127-PORTRAIT-SUBJECT-LOSS
+27 November 2026. Agent observation in the first portrait probes.
+
+The geography shot at 8.25 seconds missed the sweeper. The 12.33 and 14.17
+second pursuit probes lost the operator, and the original overhead angle
+allowed his shoulder and hand to cover the boot-print reveal. The viewer
+needed to see all three story elements and then follow the runner's action.
+The tracking aim averaged subjects at a growing longitudinal separation.
+The overhead eye was below helmet height.
+
+The revised chase camera leads the operator on a shallower angle down the
+corridor, the wide camera looks along the aisle, and the overhead is above the
+operator. Verified in the revised portrait probes. Final encoded verification
+will be recorded below. Check subject bounds at each frame of a moving portrait
+shot, and inspect complete silhouettes around the entrance, exit and reveal.
+
+YELLOW-LINE-20261127-BOOT-TARGETS
+27 November 2026. Agent measurement in the first choreography block.
+
+The first load section retained a step schedule that let ankle targets exceed
+the available reach by up to 113 mm. The expectation was a deliberate slip at
+impact, reachable foot plants thereafter, and a readable weighted posture.
+Long stance intervals lagged behind a moving pelvis; the solver then clamped
+the limb and shifted the shoe away from its target. Corrected the cadence and
+constrained pelvis height by the active ankle goals. Reopened-film geometry
+verification is pending. Check evaluated sole height and world ankle error
+across all delivered contact frames after changing cart or pelvis motion.
+
+YELLOW-LINE-20261127-RAIL-SKIN-CONTACT
+27 November 2026. Agent observation in the 23.50-second close-up.
+
+Both sets of fingers passed into the rail despite reaching the nominated wrist
+points. The desired result was two visibly loaded palms on the near surface.
+The measured intrusion along the approach axis was approximately 40 mm in the
+old pose, and the cylindrical signed distance reached roughly -35 mm. Wrist
+positions had been set before measuring the deformed skin. The correction
+retracted the two grip poses by 40.8 mm. Calibration and close-up approval of
+the revised motion are pending. Evaluate the actual deformed hand groups
+against the prop surface for both sides through the contact interval.
+
+YELLOW-LINE-20261127-EVALUATED-TOPOLOGY
+27 November 2026. Agent-observed diagnostic failure.
+
+The first reopened-scene contact checker used base mesh vertex indices for
+an evaluated mesh with 7,840 vertices. Index 8,566 was out of range and the
+check stopped before it could judge the rail. Expected a physical surface
+check on the mesh the artist sees. A geometry modifier changed the topology.
+The checker now finds the hand groups from the evaluated mesh it samples.
+The rig and picture were unaffected. The rerun is pending. Bind every group
+sample to its own evaluated mesh and confirm the same topology at each sample.
+
+YELLOW-LINE-20261127-SWEEPER-CLEARANCE
+27 November 2026. Agent measurement of the first ending.
+
+The late stopping pose moved the outside boot into the sweeper's waiting path.
+The low bumper overlap was approximately 48 mm at the largest sampled point.
+The original orbit also moved toward the trolley from below the camera. The
+desired outcome is a sweeper detour that visibly avoids the boot and trolley.
+The original route was designed around a nominal boot center, with no clearance
+check against evaluated skin and cart wheel limits. The revised route starts its
+outward shift earlier and reaches the far end of the boot along a shallow arc
+before moving away. Final picture verification is pending. Check the sweeper
+envelope against the evaluated boot and front wheel throughout the approach,
+turn and exit whenever the stop mark, boot plant or path changes.
+
+YELLOW-LINE-20261127-PACKED-AUDIO-VERSION
+27 November 2026. Agent-observed project-versus-export mismatch.
+
+A gain and transient pass updated the WAV after a Blender process had already
+loaded the previous mix. Hashing the embedded bytes showed a different file
+from the master on disk. The MP4 source was the correct master. The editable
+scene was repacked from the final WAV and reopened with an exact SHA-256 match.
+The corrected ending authoring run reads the finished WAV before saving.
+Freeze the audio master before packing and hash the reopened editable bytes
+against the exact encoder input.
+
+27 November 2026. Reopened corrected .blend verification.
+The portable project contains the exact final 960-frame WAV. The checker now
+retains integer indices from the evaluated mesh and checks topology using an
+integer count rather than a Blender dependency-graph reference across frames.
+The corrected build inspected both hands on 289 delivery frames. Measured
+rail gaps were 0.764 to 1.126 mm. Reopened geometry showed at least 0.785 mm
+of shoe-floor clearance in the tested action windows, planted target error
+below 0.007 mm, and a deliberate 251.53 mm boot slide under load. The running
+operator's head stayed within the checked portrait framing throughout the
+tracking coverage. The sweeper's sampled envelope cleared the nearest boot
+by at least 19.35 mm and the nearest trolley wheel by at least 111.015 mm.
+See review/scene-check.json for the per-frame evidence. Final encoded picture
+and playback checks remain separate.
+
+27 November 2026. Final encoded delivery verification.
+All 294 affected frames were rendered after the corrected project save and
+preceded the final MP4. The finished export decoded all 960 frames at 720 by
+1280 and 24 fps, with zero isolated-flash flags. The encoded catch audio matched
+its master at zero samples of lag. The corrected sweeper detour and unobscured
+print were inspected in the final encoded stills. Chrome played the full
+40-second file at 360 by 640 at 1x in both modes. It reported three dropped
+frames with audio, zero muted, and reached the final presentation timestamp in
+both modes. A physical handset playback result remains unmeasured.
+
+YELLOW-LINE-20261127-REFERENCE-QUALITY
+27 November 2026. User report after viewing delivery.
+
+The user described the result as stale and well below the supplied reference
+in character quality and detail. The requested comparison was against the
+opening film in qnq1Je8iBiPRlYIg.mp4. The current export completes the story
+and passes technical checks. Its close-up at about 6.75 seconds relies mostly
+on a head turn and blink. Its 19 to 30 second trolley catch is held over a
+long interval under even light, with a largely repeated bracing shape.
+The reference shows stronger facial and costume detail, layered foreground
+and background, and more pronounced changes in posing and lighting.
+
+Verified implementation findings. The film used source captures for selected
+pelvis, head and hand signals. Grounded leg poses and root travel were
+authored separately, and a short run window was looped. Existing validation
+covered contact, scene intersections, framing, encoding and sound sync.
+None of those checks evaluated the source motion's full performance, the
+quality of the facial reaction, or a matched visual benchmark. The relative
+contribution of each renderer, animation, asset and the shot setup is
+unmeasured. A Three.js renderer has not been compared on this shot.
+
+Correction pending. Isolate one catch shot. Compare the delivered animation
+with continuous full-body retargeting before changing lighting or the engine.
+Build a close-up around a usable facial performance and believable garment
+deformation. Compare the approved animation, camera, assets and cue timing in
+each renderer against the reference at the intended viewing scale. Run the
+geometry checks again and keep subjective approval open until the matched
+shot is reviewed. Complete-film quality acceptance remains OPEN.
+
+YELLOW-LINE-20261127-GLTF-CATCH-TRANSFER
+27 November 2026. Verified during the five-second renderer comparison.
+
+The first WebGPU preview exposed helper skin inside the coveralls and flat
+white materials where Blender's procedural color was expected. The skin
+export selected a portrait projection without the Blender mask, and the
+cloth export used a white sheen. The Three.js sample also appeared one frame
+late in representative captures. Frame 49 showed a right-ankle difference of
+approximately 84 mm. This invalidated the first renderer comparison.
+
+The export freezes the source body masks into a weighted mesh and reapplies
+the tracked eyelid shapes, uses the native mapped skin and a fabric sheen
+appropriate for the transfer, and supplies portable color treatments. The
+renderer explicitly registers the area-light texture tables. The browser's
+exported animation clock now starts at the first accessor time, 1/24 seconds.
+At nine matching probes, the same head, wrist, ankle and trolley targets
+agreed within 0.001 mm after clock correction. The portable material
+treatments and the native shader graph still produce different pictures.
+Full encoded verification pending.
+
+Prevention. Before a renderer comparison, inspect exported visibility,
+deformed mesh surfaces, materials and animation sampler start time. Use
+evaluated world positions on both sides over the entire delivery clock.
+Require a visual comparison for rendering features that serve different
+materials, lights or optics in the two engines.
+
+27 November 2026. Five-second comparison delivery verification.
+The final 120-frame WebGPU and Cycles outputs share the authored camera and
+Foley. Their evaluated head, ankles, wrists and trolley coordinates differed
+by at most 0.00101 mm. Source sole clearance remained positive, and the
+tracked head and ankles stayed inside the frame. All three final MP4s
+decoded all frames, had identical decoded audio, and played at 1x in Chrome
+with 120 presentation callbacks and zero reported drops. The reference panel
+uses a muted 1.15–6.15 second original widescreen excerpt. Native versus
+portable material and lighting differences are visible. The reference still
+leads in close-up detail and visual depth. Full-film quality acceptance
+remains open. See catch-study/review/verification.json.

@@ -1,0 +1,33 @@
+STUCK-NEEDLE-20261127-ASSET-DOWNLOAD-PREFLIGHT
+27 November 2026. Verified local tooling observation.
+
+A draft command failed to parse and the first complete acquisition command
+failed on an unsupported Invoke-RestMethod option. The expected behavior was
+to resolve Poly Haven's public catalog before opening destination files.
+Both invocations exited before writing assets. The impact was a delayed
+transfer. The console showed “Missing type name after '['” and “A parameter
+cannot be found that matches parameter name 'AsHashtable'.”
+
+The first invocation contained an unfinished expression. The second used a
+parameter that belongs to ConvertFrom-Json. The corrected command used the
+catalog's native returned object and checked expected file sizes and publisher
+MD5s before placing files in the kit. Corrected and verified locally.
+For future acquisitions, run a metadata-only probe through the installed
+shell and confirm returned fields before starting a multi-file transfer.
+
+STUCK-NEEDLE-20261127-MATERIAL-BLENDER-VERSION
+27 November 2026. Verified compatibility warning during asset acceptance.
+
+The publisher's Rusty Painted Metal file opened and resolved its four map
+paths in Blender 4.2.3. Its console reported “File written by newer Blender
+binary (403.34), expect loss of data!” The expected production path is a
+material that can be used in the current Blender version with verified
+appearance. No data loss was observed in the open probe. A direct append could
+change the material's behavior and has yet to be evaluated.
+
+The publisher's asset writer version is newer than the local reader. The
+standalone maps were acquired and match the publisher checksums. The asset kit
+directs Blender 4.2.3 users to those maps. File acquisition is verified.
+Appearance with the maps wired into a material under the shot lighting is open.
+Before adopting a native Blender asset, check the writer and reader versions,
+resolve its dependencies, and keep standalone maps for rebuilding the shader.

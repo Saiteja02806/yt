@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Incident Reconstruction"
+  short_description: "Show a real event through geography, mechanism and scale"
+  default_prompt: "Use $viral-3d-reconstruction to plan an original 3D short in this format for the separate explainer channel."

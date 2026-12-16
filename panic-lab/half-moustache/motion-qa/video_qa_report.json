@@ -1,0 +1,12 @@
+{
+  "mp4": "panic-lab/half-moustache/Half-Moustache-Motion.mp4",
+  "duration_s": 14.0,
+  "decode_errors": 0,
+  "lufs": null,
+  "true_peak_dbfs": null,
+  "qa_strip": "panic-lab/half-moustache/motion-qa\\qa_strip.jpg",
+  "fails": [
+    "Could not measure integrated LUFS loudness."
+  ],
+  "warns": []
+}

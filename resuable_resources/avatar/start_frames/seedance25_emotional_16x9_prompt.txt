@@ -1,0 +1,33 @@
+================================================================================
+TEJA CHUNDU — V2 EMOTIONAL 16:9 LANDSCAPE 4-SECOND HOOK PROMPT (VEO 3 / FLOW)
+================================================================================
+
+WHY V1 LOOKED TOO FLAT / CALM:
+- V1 used "calmly", "relaxed", "subtle movement", "easy gestures" -> made Veo 3
+  suppress facial expressiveness, eyebrow lift, and energetic hand motion.
+
+SETTINGS IN GOOGLE FLOW / VEO 3:
+- Aspect Ratio: 16:9 LANDSCAPE (MANDATORY so BOTH full shoulders, arms, hands,
+  and full uncropped hair stay inside frame with generous headroom!)
+- Starting Frame / Reference: 01_START_FRAME_SF02_primary.jpg (or your previous
+  landscape start frame with plain grey wall & matte black crew-neck t-shirt)
+- Duration: 4s–5s (silent or native voice — we sync cleanly to your approved
+  ElevenLabs v3 voiceover!)
+
+================================================================================
+COPY-PASTE PROMPT (EXPRESSIVE EMOTION + CRISP MOUTH + ENERGETIC HAND MOTION)
+================================================================================
+
+A single continuous, locked-off tripod 16:9 landscape medium shot (chest-up with full wide shoulders, upper arms, and generous headroom above hair), starting seamlessly from the exact person, plain matte stone-grey wall, plain matte black cotton crew-neck t-shirt, and steady soft natural side lighting of the starting frame. Keep his exact facial identity 100% locked throughout: straight dark eyebrows, sharp expressive eyes behind clear thin translucent glasses with zero white glare, natural unretouched human skin texture, dark hair, mustache, and light stubble.
+
+Full of genuine amused disbelief and high founder energy — like he just discovered something crazy and can't wait to tell a friend — he leans slightly into the lens with lively eyes, raised expressive eyebrows, and clear, well-articulated mouth and jaw movements on every syllable as he says:
+"This little pink alien app makes almost a million a month."
+
+Performance & Hand Choreography:
+- On "This little pink alien app": his eyebrows lift playfully with a slight amused smile and an animated head tilt as his right hand rises cleanly to mid-chest height in a small expressive pinch/gesture emphasizing "little", briefly gesturing upward toward the top of frame.
+- On "makes almost a million a month": his eyes widen slightly with genuine astonishment, eyebrows raise higher, and BOTH hands open smoothly outward at chest height with crisp, natural finger motion to emphasize the massive scale of "a million", landing with an incredulous micro-nod and slight smirk as his lips close naturally after "month".
+
+Speech & Mouth Articulation: Crisp, natural, expressive Indian English delivery with unmistakable clear lip and jaw movement synchronized cleanly to every word (zero mumbled or tiny mouth movement, zero slurring, zero background music, zero sound effects).
+
+Camera & Lighting: Completely locked-off stationary 16:9 tripod camera, zero zoom, zero pan, steady constant soft studio lighting, zero flickers, uniform matte stone-grey background wall cleanly separated from his hair and shoulders.
+================================================================================

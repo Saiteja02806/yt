@@ -1,0 +1,23 @@
+{
+  "duration": 40,
+  "viewport": [
+    360,
+    640
+  ],
+  "runs": [
+    {
+      "muted": false,
+      "elapsed": 40.07439999999106,
+      "last": 39.958333,
+      "callbacks": 956,
+      "dropped": 3
+    },
+    {
+      "muted": true,
+      "elapsed": 40.06740000000596,
+      "last": 39.958333,
+      "callbacks": 959,
+      "dropped": 0
+    }
+  ]
+}

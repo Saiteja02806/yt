@@ -1,0 +1,8 @@
+file 'master-0.mp4'
+duration 20.933333333
+file 'shot-628.mp4'
+duration 8.600000000
+file 'master-2.mp4'
+duration 5.633333333
+file 'final-shot-1055.mp4'
+duration 27.200000000

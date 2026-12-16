@@ -1,0 +1,10 @@
+{
+  "mp4": "../panic-lab/stamp-paper/Backdated-Stamp-Paper-Stable.mp4",
+  "duration_s": 89.5,
+  "decode_errors": 0,
+  "lufs": -14.5,
+  "true_peak_dbfs": -2.6,
+  "qa_strip": "../panic-lab/stamp-paper/hem-qa\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Hidden Systems"
+  short_description: "Reveal connected systems with one moving camera and sound"
+  default_prompt: "Use $viral-3d-cutaway to plan an original 3D short in this format for the separate explainer channel."

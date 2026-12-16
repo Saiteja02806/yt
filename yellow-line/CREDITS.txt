@@ -1,0 +1,26 @@
+THE YELLOW LINE
+40-second portrait animation
+
+The operator comes from the earlier Stuck Needle scene. The corridor, loaded
+trolley, sweeper, camera edit, Foley and sound mix were authored for this film.
+
+Recorded body motion
+Carnegie Mellon University Graphics Lab Motion Capture Database
+16_33 slow walk and stop, 16_08 run and stop, 81_06 heavy-box push
+The motion was retargeted and combined with scenery-specific hand and foot poses.
+https://mocap.cs.cmu.edu/
+
+Industrial lighting, cabinet and worn metal from Poly Haven, CC0
+Industrial Pipe & Valve 01 by Philip Modin
+https://polyhaven.com/a/industrial_pipe_and_valve_01
+https://polyhaven.com/a/power_box_01
+https://polyhaven.com/a/rusty_painted_metal
+
+Concrete 034 from ambientCG, CC0
+https://ambientcg.com/view?id=Concrete034
+
+Background milling recording
+Milling with two heads by Dušan Oblak / Work With Sounds, CC BY 4.0.
+Excerpted, filtered, level-adjusted and mixed under original Foley.
+https://commons.wikimedia.org/wiki/File:WWS_Millingtwoheads.ogg
+https://creativecommons.org/licenses/by/4.0/

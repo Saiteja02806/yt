@@ -1,0 +1,38 @@
+{
+  "input": "C:\\Users\\chund\\OneDrive\\Desktop\\zelva videos\\vidssave.com Why Millions Cheer A Real Killer 🤔 1080P.mp4",
+  "sha256": "322162767dfe847c9af5779119a34ca769cbbf3f04652dd83831d94ccb303469",
+  "width": 1080,
+  "height": 1920,
+  "avg_frame_rate": "24/1",
+  "duration": "105.541667",
+  "nb_frames": "2533",
+  "disposition": {
+    "default": 1,
+    "dub": 0,
+    "original": 0,
+    "comment": 0,
+    "lyrics": 0,
+    "karaoke": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "visual_impaired": 0,
+    "clean_effects": 0,
+    "attached_pic": 0,
+    "timed_thumbnails": 0,
+    "non_diegetic": 0,
+    "captions": 0,
+    "descriptions": 0,
+    "metadata": 0,
+    "dependent": 0,
+    "still_image": 0,
+    "multilayer": 0
+  },
+  "tags": {
+    "language": "und",
+    "handler_name": "ISO Media file produced by Google Inc."
+  },
+  "decoded_frames": 2533,
+  "native_sheets": 53,
+  "overview_frames": 212,
+  "transition_candidates": 44
+}

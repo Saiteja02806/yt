@@ -1,0 +1,10 @@
+{
+  "mp4": "panic-lab/half-moustache/film-v6/Half-Moustache.mp4",
+  "duration_s": 31.5,
+  "decode_errors": 0,
+  "lufs": -14.6,
+  "true_peak_dbfs": -1.6,
+  "qa_strip": "panic-lab/half-moustache/film-v6/qa\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

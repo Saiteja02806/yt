@@ -1,0 +1,133 @@
+{
+  "schema": "ARKit_52_Emotion_Presets_v1",
+  "description": "Reusable facial emotion presets for any 3D character with standard Apple ARKit 52 shape keys (Avaturn V2, Daz G9, CC4, MetaHuman).",
+  "presets": {
+    "neutral": {
+      "mouthSmileLeft": 0.04,
+      "mouthSmileRight": 0.04,
+      "eyeSquintLeft": 0.05,
+      "eyeSquintRight": 0.05
+    },
+    "focused_curious": {
+      "browDownLeft": 0.42,
+      "browDownRight": 0.42,
+      "browInnerUp": 0.22,
+      "eyeSquintLeft": 0.34,
+      "eyeSquintRight": 0.34,
+      "mouthPressLeft": 0.28,
+      "mouthPressRight": 0.28,
+      "mouthPucker": 0.14,
+      "eyeLookDownLeft": 0.25,
+      "eyeLookDownRight": 0.25
+    },
+    "shock_impact": {
+      "browInnerUp": 0.92,
+      "browOuterUpLeft": 0.85,
+      "browOuterUpRight": 0.85,
+      "eyeWideLeft": 0.95,
+      "eyeWideRight": 0.95,
+      "jawOpen": 0.72,
+      "mouthStretchLeft": 0.48,
+      "mouthStretchRight": 0.48,
+      "mouthLowerDownLeft": 0.35,
+      "mouthLowerDownRight": 0.35,
+      "mouthFunnel": 0.20
+    },
+    "fear_panic": {
+      "browInnerUp": 0.95,
+      "browDownLeft": 0.15,
+      "browDownRight": 0.15,
+      "eyeWideLeft": 0.88,
+      "eyeWideRight": 0.88,
+      "jawOpen": 0.44,
+      "mouthStretchLeft": 0.65,
+      "mouthStretchRight": 0.65,
+      "mouthFrownLeft": 0.45,
+      "mouthFrownRight": 0.45,
+      "mouthLowerDownLeft": 0.25,
+      "mouthLowerDownRight": 0.25,
+      "noseSneerLeft": 0.15,
+      "noseSneerRight": 0.15
+    },
+    "pain_wince": {
+      "eyeBlinkLeft": 0.82,
+      "eyeBlinkRight": 0.82,
+      "eyeSquintLeft": 0.85,
+      "eyeSquintRight": 0.85,
+      "cheekSquintLeft": 0.75,
+      "cheekSquintRight": 0.75,
+      "browDownLeft": 0.75,
+      "browDownRight": 0.75,
+      "browInnerUp": 0.45,
+      "noseSneerLeft": 0.68,
+      "noseSneerRight": 0.68,
+      "mouthUpperUpLeft": 0.55,
+      "mouthUpperUpRight": 0.55,
+      "mouthStretchLeft": 0.52,
+      "mouthStretchRight": 0.52,
+      "jawOpen": 0.28
+    },
+    "anger_yell": {
+      "browDownLeft": 0.95,
+      "browDownRight": 0.95,
+      "eyeSquintLeft": 0.48,
+      "eyeSquintRight": 0.48,
+      "eyeWideLeft": 0.25,
+      "eyeWideRight": 0.25,
+      "noseSneerLeft": 0.65,
+      "noseSneerRight": 0.65,
+      "jawOpen": 0.68,
+      "mouthUpperUpLeft": 0.60,
+      "mouthUpperUpRight": 0.60,
+      "mouthLowerDownLeft": 0.55,
+      "mouthLowerDownRight": 0.55,
+      "mouthFrownLeft": 0.45,
+      "mouthFrownRight": 0.45,
+      "mouthFunnel": 0.25
+    },
+    "breathless_relief": {
+      "browInnerUp": 0.35,
+      "eyeBlinkLeft": 0.18,
+      "eyeBlinkRight": 0.18,
+      "jawOpen": 0.26,
+      "mouthFunnel": 0.22,
+      "mouthSmileLeft": 0.12,
+      "mouthSmileRight": 0.12,
+      "mouthLowerDownLeft": 0.15,
+      "mouthLowerDownRight": 0.15
+    },
+    "sad_defeated": {
+      "browInnerUp": 0.80,
+      "eyeLookDownLeft": 0.35,
+      "eyeLookDownRight": 0.35,
+      "eyeBlinkLeft": 0.25,
+      "eyeBlinkRight": 0.25,
+      "mouthFrownLeft": 0.65,
+      "mouthFrownRight": 0.65,
+      "mouthShrugLower": 0.45,
+      "mouthPressLeft": 0.20,
+      "mouthPressRight": 0.20
+    },
+    "suspicious": {
+      "browDownLeft": 0.65,
+      "browOuterUpRight": 0.45,
+      "eyeSquintLeft": 0.55,
+      "eyeSquintRight": 0.35,
+      "eyeLookOutRight": 0.45,
+      "eyeLookInLeft": 0.45,
+      "mouthPressLeft": 0.30,
+      "mouthRight": 0.22
+    },
+    "happy_smile": {
+      "cheekSquintLeft": 0.55,
+      "cheekSquintRight": 0.55,
+      "eyeSquintLeft": 0.32,
+      "eyeSquintRight": 0.32,
+      "mouthSmileLeft": 0.72,
+      "mouthSmileRight": 0.72,
+      "jawOpen": 0.16,
+      "browOuterUpLeft": 0.18,
+      "browOuterUpRight": 0.18
+    }
+  }
+}

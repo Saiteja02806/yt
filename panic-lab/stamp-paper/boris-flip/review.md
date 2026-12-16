@@ -1,0 +1,4 @@
+Boris Toon flip review, 16 December 2026
+Single-shot standalone test, source frames 1276–1436 at 24 fps. Original film remains read-only. Local Toon rig, sets, props, face library and post from Downloads/boris-3d/boris-3d/pack/engines/toon. Chrome RTX 4050 and NVENC. Run python preview.py preview or python preview.py final.
+
+161 poses checked with finite head and corner coordinates. Largest head step 4.33 mm. Frame 0–80 shows worry, gaze down, lift and 2021 front. Medium shot intentionally crops legs. Frames 81–106 turn the paper across the grip axis. Both mitts meet the sides in the sampled turn. Frames 107–160 show 2026, blink, gaze up, and forward presentation. No visible face obstruction, empty set boundary, large flash or sudden body displacement on quarter-second sheet. Warm skin and earrings read against the hedge. Narration only, no dialogue animation. Decoded preview ends after the narrator pauses. No handoff or crowd staged for this single-character test.

@@ -1,0 +1,225 @@
+{
+  "_meta": {
+    "description": "Cross-biome color palettes & measured telemetry extracted from 3 viral 'Mildly Elsewhere' 3D explainers (Flooded Basement, Crab Tunnels, Desert Oasis). Every swatch provides sRGB hex and exact Blender linear RGB (IEC 61966-2-1).",
+    "biome_profiles": {
+      "temperate": {
+        "source_ref": "v1_flooded_basement (measured: bright=106.7, shadow_val=0.083, shadow_sat=0.452, contrast=10.41:1, colourful=16.25)",
+        "brightness_min": 88,
+        "brightness_max": 134,
+        "shadow_val_max": 0.16,
+        "shadow_sat_min": 0.22,
+        "contrast_min": 5.5,
+        "colourfulness_min": 12.0,
+        "clipped_white_max": 4.5,
+        "dark_band_sat_min": 0.42
+      },
+      "tropical": {
+        "source_ref": "v2_crab_tunnels (measured: bright=105.7, shadow_val=0.078, shadow_sat=0.584, contrast=10.59:1, colourful=28.65)",
+        "brightness_min": 86,
+        "brightness_max": 134,
+        "shadow_val_max": 0.14,
+        "shadow_sat_min": 0.35,
+        "contrast_min": 6.0,
+        "colourfulness_min": 19.0,
+        "clipped_white_max": 4.5,
+        "dark_band_sat_min": 0.50
+      },
+      "high_key_desert": {
+        "source_ref": "v3_desert_oasis (measured: bright=135.5, shadow_val=0.313, shadow_sat=0.807, contrast=2.79:1, colourful=41.94)",
+        "brightness_min": 110,
+        "brightness_max": 152,
+        "shadow_val_max": 0.35,
+        "shadow_sat_min": 0.55,
+        "contrast_min": 2.3,
+        "colourfulness_min": 28.0,
+        "clipped_white_max": 4.5,
+        "dark_band_sat_min": 0.55
+      },
+      "night_drama": {
+        "source_ref": "Act-3 night storm / moonlit ocean shots across v1 & v2",
+        "brightness_min": 32,
+        "brightness_max": 92,
+        "shadow_val_max": 0.09,
+        "shadow_sat_min": 0.25,
+        "contrast_min": 7.5,
+        "colourfulness_min": 10.0,
+        "clipped_white_max": 4.5,
+        "dark_band_sat_min": 0.40
+      }
+    }
+  },
+  "palettes": {
+    "mildly_elsewhere_daylight": {
+      "biome": "temperate",
+      "mood": "Sunlit suburban architectural explainer — crisp off-white clapboard siding, deep forest lawn, warm wood/earth, punchy 10% hero accents",
+      "lighting": {
+        "sun_color_linear": [1.0, 0.94, 0.84],
+        "sun_energy": 5.4,
+        "sun_angle_deg": 1.6,
+        "sky_cam_horizon_linear": [0.40, 0.65, 0.94],
+        "sky_cam_zenith_linear": [0.06, 0.24, 0.68],
+        "sky_cam_strength": 1.30,
+        "sky_fill_horizon_linear": [0.24, 0.42, 0.70],
+        "sky_fill_zenith_linear": [0.06, 0.18, 0.48],
+        "sky_fill_strength": 0.52,
+        "view_transform": "AgX",
+        "look": "AgX - Punchy",
+        "exposure": 0.05
+      },
+      "colors": {
+        "siding_white":        { "hex": "#DCE1E6", "linear": [0.716, 0.753, 0.791], "role": "60% crisp exterior clapboard (<=0.78 linear)" },
+        "siding_neighbor_blue":{ "hex": "#566B82", "linear": [0.093, 0.147, 0.223], "role": "30% cool blue-slate neighbor house" },
+        "shutter_charcoal":    { "hex": "#1B1E22", "linear": [0.011, 0.013, 0.016], "role": "High-contrast graphic black anchor" },
+        "roof_shingle":        { "hex": "#2F2B2A", "linear": [0.028, 0.024, 0.023], "role": "Warm dark charcoal roof" },
+        "lawn_grass_dark":     { "hex": "#1A3B10", "linear": [0.010, 0.044, 0.005], "role": "60% deep natural shadow grass" },
+        "lawn_grass_mid":      { "hex": "#2E6614", "linear": [0.027, 0.133, 0.007], "role": "60% sunlit natural grass (NEVER neon lime)" },
+        "lawn_grass_tip":      { "hex": "#487E1E", "linear": [0.065, 0.209, 0.013], "role": "Sunlit blade tips" },
+        "muddy_river_silt":    { "hex": "#655844", "linear": [0.130, 0.098, 0.058], "role": "Opaque silty river base (Fresnel mirrors sky)" },
+        "muddy_river_deep":    { "hex": "#3B3122", "linear": [0.044, 0.031, 0.016], "role": "Deep turbid river core" },
+        "clean_pool_tint":     { "hex": "#3C6E68", "linear": [0.045, 0.156, 0.138], "role": "Subtle emerald-slate clean cutaway absorption" },
+        "hose_yellow":         { "hex": "#E8B914", "linear": [0.807, 0.485, 0.007], "role": "10% focal pop on dark grass" },
+        "hose_blue":           { "hex": "#1D56C2", "linear": [0.012, 0.093, 0.539], "role": "10% neighbor hose accent" },
+        "hero_shirt_burgundy": { "hex": "#8F242C", "linear": [0.275, 0.018, 0.025], "role": "10% protagonist wardrobe pop" },
+        "truck_crimson":       { "hex": "#A80E16", "linear": [0.392, 0.004, 0.008], "role": "10% clearcoat cherry pickup paint" },
+        "tire_rubber_slate":   { "hex": "#222426", "linear": [0.016, 0.018, 0.019], "role": "Slate tire rubber (never pure black)" },
+        "fender_abs_matte":    { "hex": "#35383B", "linear": [0.036, 0.040, 0.044], "role": "Matte ABS flare contrast next to clearcoat" },
+        "soil_topsoil":        { "hex": "#362214", "linear": [0.037, 0.016, 0.007], "role": "Wet dark organic topsoil" },
+        "soil_subsoil_umber":  { "hex": "#5E4528", "linear": [0.112, 0.060, 0.021], "role": "Saturated damp clay-loam" },
+        "soil_sand_ochre":     { "hex": "#9E8050", "linear": [0.342, 0.216, 0.080], "role": "Striated golden sandy middle stratum" },
+        "soil_deep_clay":      { "hex": "#5C4738", "linear": [0.107, 0.063, 0.040], "role": "Pitted deep subsoil skirt" },
+        "gravel_bed":          { "hex": "#6E6A63", "linear": [0.156, 0.144, 0.125], "role": "Salt-and-pepper crushed drainage gravel" }
+      }
+    },
+    "tropical_jungle_road": {
+      "biome": "tropical",
+      "mood": "Sun-drenched island road & lush rainforest — weathered medium-cool gray asphalt, emerald-to-chartreuse canopy, terracotta clay, scarlet focal swarms & yellow machinery",
+      "lighting": {
+        "sun_color_linear": [1.0, 0.96, 0.90],
+        "sun_energy": 5.8,
+        "sun_angle_deg": 1.8,
+        "sky_cam_horizon_linear": [0.68, 0.88, 0.96],
+        "sky_cam_zenith_linear": [0.10, 0.36, 0.84],
+        "sky_cam_strength": 1.35,
+        "sky_fill_horizon_linear": [0.22, 0.42, 0.72],
+        "sky_fill_zenith_linear": [0.05, 0.16, 0.46],
+        "sky_fill_strength": 0.40,
+        "view_transform": "AgX",
+        "look": "AgX - Punchy",
+        "exposure": -0.10
+      },
+      "colors": {
+        "asphalt_sunlit":      { "hex": "#858E92", "linear": [0.235, 0.270, 0.287], "role": "60% medium-cool weathered asphalt (NEVER pitch black)" },
+        "asphalt_shadow":      { "hex": "#454A4F", "linear": [0.060, 0.068, 0.078], "role": "Tire tracks & dappled shadow road tone" },
+        "canopy_shadow_deep":  { "hex": "#222B12", "linear": [0.016, 0.024, 0.006], "role": "Deep chromatic forest black anchor" },
+        "canopy_mid_emerald":  { "hex": "#274916", "linear": [0.020, 0.067, 0.008], "role": "Mid rainforest leaf shadow" },
+        "canopy_sun_chartreuse":{ "hex": "#96C768", "linear": [0.305, 0.571, 0.138], "role": "Translucent warm sunlit crown tips" },
+        "laterite_clay_red":   { "hex": "#A84838", "linear": [0.392, 0.065, 0.040], "role": "30% muted island terracotta earth" },
+        "fallen_leaf_ochre":   { "hex": "#C9A17A", "linear": [0.584, 0.356, 0.195], "role": "GeoNodes scattered dead leaf litter" },
+        "tree_bark_pale":      { "hex": "#86847A", "linear": [0.238, 0.231, 0.195], "role": "Tall emergent rainforest trunks" },
+        "crab_scarlet":        { "hex": "#C81E1E", "linear": [0.578, 0.013, 0.013], "role": "10% focal swarm primary (55%)" },
+        "crab_vermilion":      { "hex": "#E24C24", "linear": [0.761, 0.072, 0.018], "role": "10% focal swarm bright jitter (30%)" },
+        "crab_ruby":           { "hex": "#98121B", "linear": [0.314, 0.006, 0.011], "role": "10% focal swarm deep jitter (12%)" },
+        "crab_plum_rare":      { "hex": "#38143D", "linear": [0.040, 0.007, 0.047], "role": "Rare dark morph accent (3%)" },
+        "excavator_ochre":     { "hex": "#D89A2B", "linear": [0.687, 0.323, 0.024], "role": "Construction machinery hero accent" },
+        "pickup_cobalt":       { "hex": "#1B43A8", "linear": [0.011, 0.056, 0.392], "role": "Cool blue vehicle pop vs scarlet swarm" },
+        "sign_yellow":         { "hex": "#E5C624", "linear": [0.784, 0.565, 0.018], "role": "High-visibility diamond warning sign" },
+        "culvert_concrete":    { "hex": "#B0B5B8", "linear": [0.434, 0.462, 0.479], "role": "Precast concrete box culvert" },
+        "funnel_galvanized":   { "hex": "#A9B4A8", "linear": [0.397, 0.456, 0.392], "role": "Curved galvanized steel guide barrier" }
+      }
+    },
+    "sahara_desert_oasis": {
+      "biome": "high_key_desert",
+      "mood": "High-key sunlit Sahara erg — glowing golden dunes with saturated burnt-amber bounce shadows (sat 0.75+), azure sky cap, olive date palms, glossy wet capillary cutaway & cyan aquifer water",
+      "lighting": {
+        "sun_color_linear": [1.0, 0.92, 0.80],
+        "sun_energy": 5.6,
+        "sun_angle_deg": 1.1,
+        "sky_cam_horizon_linear": [0.84, 0.78, 0.66],
+        "sky_cam_zenith_linear": [0.14, 0.50, 0.92],
+        "sky_cam_strength": 1.30,
+        "sky_fill_horizon_linear": [0.68, 0.42, 0.16],
+        "sky_fill_zenith_linear": [0.22, 0.44, 0.74],
+        "sky_fill_strength": 0.58,
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "exposure": 0.0
+      },
+      "colors": {
+        "sand_sunlit_gold":    { "hex": "#DFA365", "linear": [0.738, 0.366, 0.130], "role": "60% sunlit windward dune sand" },
+        "sand_mid_ochre":      { "hex": "#CD8E3C", "linear": [0.610, 0.270, 0.045], "role": "60% primary desert sand midtone" },
+        "sand_shadow_amber":   { "hex": "#98663B", "linear": [0.314, 0.133, 0.044], "role": "Saturated warm shaded slip-face" },
+        "wet_capillary_umber": { "hex": "#4B3018", "linear": [0.070, 0.029, 0.009], "role": "30% glossy wet subsurface sand (R=0.14, Coat=0.85)" },
+        "humic_topsoil":       { "hex": "#3A2514", "linear": [0.042, 0.018, 0.007], "role": "Dark crumbly oasis soil mat" },
+        "palm_frond_shadow":   { "hex": "#4B4B25", "linear": [0.070, 0.070, 0.018], "role": "Shaded interior palm crown" },
+        "palm_frond_olive":    { "hex": "#587629", "linear": [0.098, 0.181, 0.022], "role": "30% complementary emerald-olive date palms" },
+        "palm_frond_backlit":  { "hex": "#809C4E", "linear": [0.216, 0.332, 0.076], "role": "Warm translucent sunlit palm tips" },
+        "palm_trunk_bark":     { "hex": "#5A3624", "linear": [0.102, 0.037, 0.018], "role": "Stout date palm trunk" },
+        "root_fiber_tan":      { "hex": "#D4AF6C", "linear": [0.658, 0.429, 0.150], "role": "3D branching subterranean root networks" },
+        "aquifer_cyan_bright": { "hex": "#85DCF8", "linear": [0.235, 0.716, 0.939], "role": "10% luminous cutaway well/water-table meniscus" },
+        "borehole_turquoise":  { "hex": "#2CA9C7", "linear": [0.025, 0.397, 0.571], "role": "10% pumped aquifer pipe/tower accent" },
+        "flood_oasis_teal":    { "hex": "#55989B", "linear": [0.091, 0.314, 0.328], "role": "Translucent rising oasis floodwater" },
+        "fence_reed_tan":      { "hex": "#C7AD85", "linear": [0.571, 0.418, 0.235], "role": "Woven palm-frond windbreak fences" },
+        "el_oued_dome_white":  { "hex": "#ECECE8", "linear": [0.839, 0.839, 0.807], "role": "Highlight anchor whitewashed courtyard domes" }
+      }
+    },
+    "basement_warm_tension": {
+      "biome": "temperate",
+      "mood": "Claustrophobic realistic interior — warm 3000K overhead tungsten, deep dark shadows, damp reflective concrete, vertical seepage streaks",
+      "lighting": {
+        "key_color_linear": [1.0, 0.78, 0.48],
+        "key_energy": 140.0,
+        "fill_color_linear": [0.42, 0.56, 0.85],
+        "fill_energy": 18.0,
+        "sky_fill_strength": 0.18,
+        "view_transform": "AgX",
+        "look": "AgX - Punchy",
+        "exposure": -0.15
+      },
+      "colors": {
+        "cinderblock_warm":    { "hex": "#B8A890", "linear": [0.479, 0.392, 0.279], "role": "Warm limestone cinderblock" },
+        "cinderblock_mortar":  { "hex": "#3D372E", "linear": [0.047, 0.038, 0.027], "role": "Deep recessed dark mortar joints" },
+        "waterproof_membrane": { "hex": "#0F1012", "linear": [0.005, 0.005, 0.006], "role": "Satin black exterior tar waterproofing sheet" },
+        "concrete_floor_damp": { "hex": "#6E6557", "linear": [0.156, 0.130, 0.095], "role": "Damp mottled basement slab" },
+        "joist_pine":          { "hex": "#C29B64", "linear": [0.539, 0.328, 0.127], "role": "Exposed 2x10 wooden floor joists" },
+        "ibeam_red_oxide":     { "hex": "#6E3224", "linear": [0.156, 0.032, 0.018], "role": "Red-oxide primed steel ceiling I-beam" },
+        "pink_insulation":     { "hex": "#E08A98", "linear": [0.745, 0.254, 0.314], "role": "Cutaway wall cavity fiberglass batt" },
+        "sensor_led_green":    { "hex": "#44FF6E", "linear": [0.058, 1.000, 0.156], "role": "Emissive focal indicator (Strength 15-22)" }
+      }
+    },
+    "workbench_analogy_pop": {
+      "biome": "temperate",
+      "mood": "Hands-on physical metaphor — rich oiled honey-amber plank wood vs complementary emerald-teal aluminum can (150-deg hue separation)",
+      "colors": {
+        "wood_honey_light":    { "hex": "#C87A38", "linear": [0.578, 0.195, 0.040], "role": "Worn varnished plank highlight" },
+        "wood_amber_mid":      { "hex": "#9E5624", "linear": [0.342, 0.093, 0.018], "role": "Primary aged workbench pine/oak" },
+        "wood_grain_dark":     { "hex": "#4F260F", "linear": [0.078, 0.019, 0.005], "role": "Dark oil stains, grain fibers & bevel seams" },
+        "pegboard_tan":        { "hex": "#B89472", "linear": [0.479, 0.296, 0.168], "role": "Warm perforated workshop pegboard" },
+        "soda_can_teal":       { "hex": "#0B8077", "linear": [0.003, 0.216, 0.184], "role": "Complementary anodized aluminum can" },
+        "rubber_glove_yellow": { "hex": "#DEC67B", "linear": [0.723, 0.565, 0.198], "role": "Matte rubber work glove" }
+      }
+    },
+    "storm_night_crisis": {
+      "biome": "night_drama",
+      "mood": "High-stakes night/moonlight escalation — deep midnight navy sky & dark reflective water framing warm 2800K lit interiors or silver moon glitter",
+      "lighting": {
+        "sun_color_linear": [0.54, 0.72, 1.0],
+        "sun_energy": 1.35,
+        "sky_cam_horizon_linear": [0.03, 0.07, 0.16],
+        "sky_cam_zenith_linear": [0.006, 0.018, 0.055],
+        "sky_cam_strength": 0.95,
+        "sky_fill_horizon_linear": [0.02, 0.05, 0.12],
+        "sky_fill_zenith_linear": [0.005, 0.014, 0.045],
+        "sky_fill_strength": 0.26,
+        "view_transform": "AgX",
+        "look": "AgX - Punchy",
+        "exposure": -0.05
+      },
+      "colors": {
+        "night_sky_navy":      { "hex": "#0F1D36", "linear": [0.005, 0.012, 0.037], "role": "Deep cobalt-navy exterior cutaway backdrop" },
+        "moonlit_ocean_deep":  { "hex": "#152A38", "linear": [0.008, 0.023, 0.040], "role": "Deep night sea catching silver moon glitter" },
+        "warm_window_amber":   { "hex": "#FFB85C", "linear": [1.000, 0.479, 0.107], "role": "10% warm sanctuary interior glow" },
+        "warning_red_glow":    { "hex": "#FF2E24", "linear": [1.000, 0.027, 0.018], "role": "10% danger/alarm accent" }
+      }
+    }
+  }
+}

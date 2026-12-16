@@ -1,0 +1,35 @@
+{
+  "renderer": "WebGPU",
+  "framesCompared": 120,
+  "maximumPositionDeltaMm": {
+    "head": 0.0007510954021314219,
+    "trolley": 0.00004527956232180941,
+    "feet": 0.0009738633748327565,
+    "wrists": 0.0010086862226855494
+  },
+  "minimumSoleClearanceMm": 0.783,
+  "minimumHeadAndAnkleFrameMargin": 0.059239983558654785,
+  "playback": [
+    {
+      "name": "three",
+      "duration": 5,
+      "lastPresentation": 4.958333,
+      "callbacks": 120,
+      "dropped": 0
+    },
+    {
+      "name": "cycles",
+      "duration": 5,
+      "lastPresentation": 4.958333,
+      "callbacks": 120,
+      "dropped": 0
+    },
+    {
+      "name": "comparison",
+      "duration": 5,
+      "lastPresentation": 4.958333,
+      "callbacks": 120,
+      "dropped": 0
+    }
+  ]
+}

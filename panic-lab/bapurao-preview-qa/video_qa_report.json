@@ -1,0 +1,12 @@
+{
+  "mp4": "panic-lab/bapurao-te-preview.mp4",
+  "duration_s": 49.0,
+  "decode_errors": 0,
+  "lufs": null,
+  "true_peak_dbfs": null,
+  "qa_strip": "panic-lab/bapurao-preview-qa\\qa_strip.jpg",
+  "fails": [
+    "Could not measure integrated LUFS loudness."
+  ],
+  "warns": []
+}

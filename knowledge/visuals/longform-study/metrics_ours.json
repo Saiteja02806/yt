@@ -1,0 +1,92 @@
+{
+ "salon": {
+  "bright": 66.871,
+  "sat": 46.965,
+  "contrast": 30.949,
+  "detail": 0.093,
+  "flat_tiles": 0.0,
+  "colours": 105,
+  "dark": 0.001,
+  "clip": 0.0
+ },
+ "empty": {
+  "bright": 67.371,
+  "sat": 45.484,
+  "contrast": 33.263,
+  "detail": 0.085,
+  "flat_tiles": 0.0,
+  "colours": 98,
+  "dark": 0.001,
+  "clip": 0.0
+ },
+ "stairs": {
+  "bright": 79.349,
+  "sat": 30.153,
+  "contrast": 36.084,
+  "detail": 0.052,
+  "flat_tiles": 0.375,
+  "colours": 73,
+  "dark": 0.017,
+  "clip": 0.0
+ },
+ "attic": {
+  "bright": 93.558,
+  "sat": 33.804,
+  "contrast": 43.165,
+  "detail": 0.079,
+  "flat_tiles": 0.0,
+  "colours": 54,
+  "dark": 0.023,
+  "clip": 0.0
+ },
+ "hotel": {
+  "bright": 121.242,
+  "sat": 37.01,
+  "contrast": 53.725,
+  "detail": 0.147,
+  "flat_tiles": 0.0,
+  "colours": 89,
+  "dark": 0.011,
+  "clip": 0.0
+ },
+ "louvre": {
+  "bright": 140.683,
+  "sat": 17.474,
+  "contrast": 50.913,
+  "detail": 0.191,
+  "flat_tiles": 0.0,
+  "colours": 91,
+  "dark": 0.0,
+  "clip": 0.0
+ },
+ "prints": {
+  "bright": 67.885,
+  "sat": 35.954,
+  "contrast": 43.218,
+  "detail": 0.138,
+  "flat_tiles": 0.0,
+  "colours": 98,
+  "dark": 0.017,
+  "clip": 0.0
+ },
+ "kiosk": {
+  "bright": 130.387,
+  "sat": 17.918,
+  "contrast": 54.903,
+  "detail": 0.194,
+  "flat_tiles": 0.0,
+  "colours": 97,
+  "dark": 0.002,
+  "clip": 0.0
+ },
+ "court": {
+  "bright": 89.551,
+  "sat": 28.434,
+  "contrast": 61.039,
+  "detail": 0.051,
+  "flat_tiles": 0.125,
+  "colours": 61,
+  "dark": 0.066,
+  "clip": 0.0
+ }
+}

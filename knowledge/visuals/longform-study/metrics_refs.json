@@ -1,0 +1,58 @@
+{
+ "zombie1": {
+  "bright": 138.282,
+  "sat": 22.474,
+  "contrast": 38.946,
+  "detail": 0.174,
+  "flat_tiles": 0.0,
+  "colours": 91.0,
+  "dark": 0.047,
+  "clip": 0.0,
+  "frames": 61,
+  "duration": 492,
+  "cuts_per_min": 13.8,
+  "median_shot_s": 3.77
+ },
+ "zombie2": {
+  "bright": 152.628,
+  "sat": 14.036,
+  "contrast": 44.089,
+  "detail": 0.192,
+  "flat_tiles": 0.031,
+  "colours": 94.0,
+  "dark": 0.04,
+  "clip": 0.001,
+  "frames": 58,
+  "duration": 461,
+  "cuts_per_min": 9.9,
+  "median_shot_s": 5.37
+ },
+ "zombie3": {
+  "bright": 105.675,
+  "sat": 21.355,
+  "contrast": 45.085,
+  "detail": 0.175,
+  "flat_tiles": 0.0,
+  "colours": 104.0,
+  "dark": 0.067,
+  "clip": 0.0,
+  "frames": 75,
+  "duration": 602,
+  "cuts_per_min": 14.9,
+  "median_shot_s": 3.67
+ },
+ "oneminute": {
+  "bright": 85.19,
+  "sat": 15.895,
+  "contrast": 43.294,
+  "detail": 0.045,
+  "flat_tiles": 0.375,
+  "colours": 60.0,
+  "dark": 0.097,
+  "clip": 0.0,
+  "frames": 37,
+  "duration": 299,
+  "cuts_per_min": 11.8,
+  "median_shot_s": 3.1
+ }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Realism Review"
+  short_description: "Compare reference frames and correct toy-like 3D rendering"
+  default_prompt: "Use $viral-3d-realism to review this 3D explainer against its reference at matching timestamps."

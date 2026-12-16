@@ -1,0 +1,200 @@
+{
+  "selected": 292,
+  "nodes": 455,
+  "skins": 1,
+  "animations": [
+    {
+      "name": "Plant Operator | Pose Rig",
+      "channels": {
+        "translation": 164,
+        "rotation": 163,
+        "scale": 163,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Plant Operator.body",
+      "channels": {
+        "translation": 0,
+        "rotation": 0,
+        "scale": 0,
+        "weights": 1
+      }
+    },
+    {
+      "name": "Plant Operator.eyebrow007",
+      "channels": {
+        "translation": 0,
+        "rotation": 0,
+        "scale": 0,
+        "weights": 1
+      }
+    },
+    {
+      "name": "Plant Operator.eyelashes01",
+      "channels": {
+        "translation": 0,
+        "rotation": 0,
+        "scale": 0,
+        "weights": 1
+      }
+    },
+    {
+      "name": "Trolley | animated chassis",
+      "channels": {
+        "translation": 1,
+        "rotation": 0,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Castor | rolling axle",
+      "channels": {
+        "translation": 0,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Castor | rolling axle.001",
+      "channels": {
+        "translation": 0,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Castor | rolling axle.002",
+      "channels": {
+        "translation": 0,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Castor | rolling axle.003",
+      "channels": {
+        "translation": 0,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.001",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.002",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.003",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.004",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.005",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.006",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.007",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.008",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.009",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    },
+    {
+      "name": "Loose front chain.010",
+      "channels": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 0,
+        "weights": 0
+      }
+    }
+  ],
+  "materials": 31,
+  "images": 18,
+  "mask": {
+    "vertices": 7840,
+    "morphs": [
+      "Blink.L",
+      "Blink.R"
+    ]
+  },
+  "base_color_fallback": [
+    "Burnt orange | worn hard-hat shell",
+    "Bridge steel",
+    "Aisle marking | faded ochre",
+    "Old wall panels",
+    "Sage grey powdercoat",
+    "Painted overhead steel",
+    "Machined zinc",
+    "Worn lettering",
+    "Tyre rubber",
+    "Weathered shipping panels",
+    "Trolley | oxidized aqua steel"
+  ]
+}

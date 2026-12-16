@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rotating palace asset review</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #2e2733; }
+    canvas { display: block; }
+  </style>
+  <script type="importmap">
+    {"imports": {
+      "three": "../../node_modules/three/build/three.module.js",
+      "three/addons/": "../../node_modules/three/examples/jsm/",
+      "three/examples/jsm/": "../../node_modules/three/examples/jsm/"
+    }}
+  </script>
+</head>
+<body>
+  <script type="module">
+    import * as THREE from 'three';
+    import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+    import {createRoyalActor, createRoyalCrown} from './royal-cast.mjs';
+    import {createPalaceSet, PALACE_VIEWS} from './palace-sets.mjs';
+    import {createPalacePreview, PALACE_PREVIEW_FPS, PALACE_PREVIEW_FRAMES} from './palace-preview-motion.mjs';
+
+    const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 0.93;
+    document.body.appendChild(renderer.domElement);
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    const studio = new RoomEnvironment();
+    const environment = pmrem.fromScene(studio, 0.04);
+    studio.dispose();
+    pmrem.dispose();
+
+    function castScene(role) {
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color('#534954');
+      const floor = new THREE.Mesh(new THREE.CircleGeometry(200, 48),
+        new THREE.MeshStandardMaterial({color: '#665b68', roughness: 1}));
+      floor.rotation.x = -Math.PI / 2;
+      floor.receiveShadow = true;
+      scene.add(floor);
+      scene.add(new THREE.HemisphereLight('#f4efff', '#847078', 2.25));
+      const light = new THREE.DirectionalLight('#ffe4c9', 3.18);
+      light.position.set(-3, 5, 4);
+      light.castShadow = true;
+      light.shadow.normalBias = 0.024;
+      light.shadow.mapSize.set(1536, 1536);
+      scene.add(light);
+      const rim = new THREE.DirectionalLight('#c2d7ff', 1.35);
+      rim.position.set(3, 2, -2);
+      scene.add(rim);
+      const actor = role === 'crown' ? createRoyalCrown() : createRoyalActor(role);
+      scene.add(actor);
+      return scene;
+    }
+
+    function gpuDetails() {
+      const gl = renderer.getContext();
+      const info = gl.getExtension('WEBGL_debug_renderer_info');
+      return {device: info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER),
+        triangles: renderer.info.render.triangles, calls: renderer.info.render.calls};
+    }
+
+    let currentScene, currentView, currentRotation;
+    window.drawPalace = ({view, bearing = 0, rotation = 0, exposure = 0.93}) => {
+      if (view !== currentView || rotation !== currentRotation) {
+        if (currentScene) {
+          // The review requests a small known set of views. Dispose only the per-scene live mirror target.
+          currentScene.traverse((object) => {
+            if (object.isReflector) object.dispose();
+          });
+        }
+        currentScene = view in PALACE_VIEWS ? createPalaceSet(view, {rotation}) : castScene(view);
+        currentScene.environment = environment.texture;
+        currentScene.environmentIntensity = view in PALACE_VIEWS ? 0.44 : 0.50;
+        currentView = view;
+        currentRotation = rotation;
+      }
+      renderer.setSize(innerWidth, innerHeight);
+      renderer.toneMappingExposure = exposure;
+      const crown = view === 'crown';
+      const settings = PALACE_VIEWS[view] ?? (crown
+        ? {position: [0.76, 0.66, 1.51], target: [0, 0.08, 0], fov: 32}
+        : {position: [Math.sin(bearing) * 4.8, 1.49, Math.cos(bearing) * 4.8], target: [0.04, 1.08, 0], fov: 28});
+      const camera = new THREE.PerspectiveCamera(settings.fov, innerWidth / innerHeight, 0.045, 42);
+      camera.position.set(...settings.position);
+      camera.lookAt(...settings.target);
+      renderer.render(currentScene, camera);
+      return gpuDetails();
+    };
+    const view = new URLSearchParams(location.search).get('view') ?? 'reveal';
+    if (view === 'motion') {
+      const preview = createPalacePreview();
+      for (const scene of preview.scenes) {
+        scene.environment = environment.texture;
+        scene.environmentIntensity = 0.37;
+      }
+      const camera = new THREE.PerspectiveCamera(43, innerWidth / innerHeight, 0.045, 42);
+      renderer.setSize(innerWidth, innerHeight);
+      window.palaceTiming = {fps: PALACE_PREVIEW_FPS, frames: PALACE_PREVIEW_FRAMES};
+      window.drawPalaceMotion = (frame, capture = false) => {
+        const {scene, beat} = preview.sample(frame, camera);
+        renderer.render(scene, camera);
+        return capture ? renderer.domElement.toDataURL('image/jpeg', 0.91).split(',')[1] : {beat, ...gpuDetails()};
+      };
+      window.drawPalaceMotion(0);
+    } else {
+      window.drawPalace({view});
+    }
+  </script>
+</body>
+</html>

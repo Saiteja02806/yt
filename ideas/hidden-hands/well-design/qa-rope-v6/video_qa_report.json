@@ -1,0 +1,10 @@
+{
+  "mp4": "ideas/hidden-hands/well-design/well_rope_v5_vs_v6.mp4",
+  "duration_s": 4.6,
+  "decode_errors": 0,
+  "lufs": -15.3,
+  "true_peak_dbfs": -1.0,
+  "qa_strip": "ideas/hidden-hands/well-design/qa-rope-v6\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

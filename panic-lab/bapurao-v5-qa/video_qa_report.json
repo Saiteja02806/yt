@@ -1,0 +1,10 @@
+{
+  "mp4": "panic-lab/bapurao-telugu-v5.mp4",
+  "duration_s": 58.75,
+  "decode_errors": 0,
+  "lufs": -14.8,
+  "true_peak_dbfs": -1.5,
+  "qa_strip": "panic-lab/bapurao-v5-qa\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

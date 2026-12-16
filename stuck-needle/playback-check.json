@@ -1,0 +1,25 @@
+{
+  "duration": 15,
+  "sourceWidth": 720,
+  "sourceHeight": 1280,
+  "viewportWidth": 360,
+  "viewportHeight": 640,
+  "runs": [
+    {
+      "muted": false,
+      "elapsedSeconds": 15.30489999999106,
+      "droppedFrames": 0,
+      "presentationCallbacks": 359,
+      "firstObservedTimestamp": 0.041667,
+      "lastObservedTimestamp": 14.958333
+    },
+    {
+      "muted": true,
+      "elapsedSeconds": 15.04159999999404,
+      "droppedFrames": 0,
+      "presentationCallbacks": 359,
+      "firstObservedTimestamp": 0.041667,
+      "lastObservedTimestamp": 14.958333
+    }
+  ]
+}

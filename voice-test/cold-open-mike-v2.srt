@@ -1,0 +1,92 @@
+1
+00:00:00,300 --> 00:00:03,546
+In September 2026, an engineer
+at Binance,
+
+2
+00:00:03,586 --> 00:00:06,584
+the giant crypto exchange, is in
+a job interview.
+
+3
+00:00:06,734 --> 00:00:08,699
+RECRUITER: We loved your profile.
+
+4
+00:00:08,749 --> 00:00:10,899
+ENGINEER: Thanks! So what's the next step?
+
+5
+00:00:10,949 --> 00:00:13,796
+RECRUITER: Just a small coding test.
+Nothing big.
+
+6
+00:00:13,996 --> 00:00:15,686
+Good company. Good offer.
+
+7
+00:00:15,726 --> 00:00:18,356
+Binance says someone claiming to
+be the CEO even
+
+8
+00:00:18,396 --> 00:00:19,912
+joins one of the calls.
+
+9
+00:00:19,952 --> 00:00:21,394
+There's just one problem.
+
+10
+00:00:21,473 --> 00:00:24,784
+According to Binance, the
+company doesn't exist.
+
+11
+00:00:25,584 --> 00:00:27,820
+Weeks later, on a Thursday
+afternoon,
+
+12
+00:00:27,860 --> 00:00:31,612
+a little after four, money
+starts leaving Binance.
+
+13
+00:00:31,737 --> 00:00:34,015
+One blockchain. Then another.
+
+14
+00:00:34,141 --> 00:00:37,591
+Then ten. About 20 minutes
+later,
+
+15
+00:00:37,635 --> 00:00:40,390
+roughly $6.3 billion is gone.
+
+16
+00:00:40,886 --> 00:00:43,342
+Blockchain analysts at TRM Labs
+call it the
+
+17
+00:00:43,382 --> 00:00:45,544
+biggest crypto theft ever
+recorded.
+
+18
+00:00:45,669 --> 00:00:47,998
+This is the story of how a
+coding test opened
+
+19
+00:00:48,038 --> 00:00:49,530
+the biggest vault in crypto,
+
+20
+00:00:49,570 --> 00:00:52,023
+and who was waiting on the other
+end of the call.
+

@@ -1,0 +1,1050 @@
+[
+ {
+  "line": 1,
+  "text": "A man fills giant tanks with water… and banks lend him 180 million dollars for it.",
+  "start": 0.21,
+  "end": 5.38,
+  "words": [
+   {
+    "w": "A",
+    "t": 0.21
+   },
+   {
+    "w": "man",
+    "t": 0.32
+   },
+   {
+    "w": "fills",
+    "t": 0.57
+   },
+   {
+    "w": "giant",
+    "t": 0.93
+   },
+   {
+    "w": "tanks",
+    "t": 1.32
+   },
+   {
+    "w": "with",
+    "t": 1.64
+   },
+   {
+    "w": "water…",
+    "t": 1.79
+   },
+   {
+    "w": "and",
+    "t": 2.38
+   },
+   {
+    "w": "banks",
+    "t": 2.6
+   },
+   {
+    "w": "lend",
+    "t": 2.81
+   },
+   {
+    "w": "him",
+    "t": 3.06
+   },
+   {
+    "w": "180",
+    "t": 3.24
+   },
+   {
+    "w": "million",
+    "t": 3.38
+   },
+   {
+    "w": "dollars",
+    "t": 4.63
+   },
+   {
+    "w": "for",
+    "t": 5.03
+   },
+   {
+    "w": "it.",
+    "t": 5.17
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "He runs a farm of huge steel tanks, filled with cooking oil.",
+  "start": 5.43,
+  "end": 8.48,
+  "words": [
+   {
+    "w": "He",
+    "t": 5.43
+   },
+   {
+    "w": "runs",
+    "t": 5.54
+   },
+   {
+    "w": "a",
+    "t": 5.76
+   },
+   {
+    "w": "farm",
+    "t": 5.83
+   },
+   {
+    "w": "of",
+    "t": 6.15
+   },
+   {
+    "w": "huge",
+    "t": 6.33
+   },
+   {
+    "w": "steel",
+    "t": 6.69
+   },
+   {
+    "w": "tanks,",
+    "t": 6.97
+   },
+   {
+    "w": "filled",
+    "t": 7.47
+   },
+   {
+    "w": "with",
+    "t": 7.69
+   },
+   {
+    "w": "cooking",
+    "t": 7.83
+   },
+   {
+    "w": "oil.",
+    "t": 8.12
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Banks will lend him money on that oil, but only after an inspector checks every tank.",
+  "start": 8.52,
+  "end": 12.51,
+  "words": [
+   {
+    "w": "Banks",
+    "t": 8.52
+   },
+   {
+    "w": "will",
+    "t": 8.8
+   },
+   {
+    "w": "lend",
+    "t": 8.92
+   },
+   {
+    "w": "him",
+    "t": 9.09
+   },
+   {
+    "w": "money",
+    "t": 9.23
+   },
+   {
+    "w": "on",
+    "t": 9.45
+   },
+   {
+    "w": "that",
+    "t": 9.59
+   },
+   {
+    "w": "oil,",
+    "t": 9.73
+   },
+   {
+    "w": "but",
+    "t": 10.09
+   },
+   {
+    "w": "only",
+    "t": 10.38
+   },
+   {
+    "w": "after",
+    "t": 10.66
+   },
+   {
+    "w": "an",
+    "t": 10.84
+   },
+   {
+    "w": "inspector",
+    "t": 10.95
+   },
+   {
+    "w": "checks",
+    "t": 11.62
+   },
+   {
+    "w": "every",
+    "t": 11.88
+   },
+   {
+    "w": "tank.",
+    "t": 12.16
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "So the inspector climbs the ladder, opens the hatch, and drops in a long stick.",
+  "start": 12.54,
+  "end": 16.27,
+  "words": [
+   {
+    "w": "So",
+    "t": 12.54
+   },
+   {
+    "w": "the",
+    "t": 12.65
+   },
+   {
+    "w": "inspector",
+    "t": 12.76
+   },
+   {
+    "w": "climbs",
+    "t": 13.19
+   },
+   {
+    "w": "the",
+    "t": 13.47
+   },
+   {
+    "w": "ladder,",
+    "t": 13.58
+   },
+   {
+    "w": "opens",
+    "t": 14.12
+   },
+   {
+    "w": "the",
+    "t": 14.37
+   },
+   {
+    "w": "hatch,",
+    "t": 14.47
+   },
+   {
+    "w": "and",
+    "t": 15.0
+   },
+   {
+    "w": "drops",
+    "t": 15.19
+   },
+   {
+    "w": "in",
+    "t": 15.4
+   },
+   {
+    "w": "a",
+    "t": 15.62
+   },
+   {
+    "w": "long",
+    "t": 15.76
+   },
+   {
+    "w": "stick.",
+    "t": 15.97
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "It comes up dripping with oil. Tank full. Sign here.",
+  "start": 16.3,
+  "end": 18.99,
+  "words": [
+   {
+    "w": "It",
+    "t": 16.3
+   },
+   {
+    "w": "comes",
+    "t": 16.45
+   },
+   {
+    "w": "up",
+    "t": 16.66
+   },
+   {
+    "w": "dripping",
+    "t": 16.91
+   },
+   {
+    "w": "with",
+    "t": 17.3
+   },
+   {
+    "w": "oil.",
+    "t": 17.45
+   },
+   {
+    "w": "Tank",
+    "t": 17.86
+   },
+   {
+    "w": "full.",
+    "t": 18.07
+   },
+   {
+    "w": "Sign",
+    "t": 18.48
+   },
+   {
+    "w": "here.",
+    "t": 18.7
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "The bank pays.",
+  "start": 19.03,
+  "end": 19.87,
+  "words": [
+   {
+    "w": "The",
+    "t": 19.03
+   },
+   {
+    "w": "bank",
+    "t": 19.21
+   },
+   {
+    "w": "pays.",
+    "t": 19.35
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "Next month, more tanks. The inspector checks. Full. The bank pays more.",
+  "start": 19.9,
+  "end": 23.59,
+  "words": [
+   {
+    "w": "Next",
+    "t": 19.9
+   },
+   {
+    "w": "month,",
+    "t": 20.12
+   },
+   {
+    "w": "more",
+    "t": 20.52
+   },
+   {
+    "w": "tanks.",
+    "t": 20.73
+   },
+   {
+    "w": "The",
+    "t": 21.21
+   },
+   {
+    "w": "inspector",
+    "t": 21.28
+   },
+   {
+    "w": "checks.",
+    "t": 21.71
+   },
+   {
+    "w": "Full.",
+    "t": 22.28
+   },
+   {
+    "w": "The",
+    "t": 22.64
+   },
+   {
+    "w": "bank",
+    "t": 22.73
+   },
+   {
+    "w": "pays",
+    "t": 22.95
+   },
+   {
+    "w": "more.",
+    "t": 23.45
+   }
+  ]
+ },
+ {
+  "line": 8,
+  "text": "Then dozens of tanks. Then a whole farm.",
+  "start": 23.62,
+  "end": 26.4,
+  "words": [
+   {
+    "w": "Then",
+    "t": 23.62
+   },
+   {
+    "w": "dozens",
+    "t": 23.98
+   },
+   {
+    "w": "of",
+    "t": 24.34
+   },
+   {
+    "w": "tanks.",
+    "t": 24.45
+   },
+   {
+    "w": "Then",
+    "t": 25.01
+   },
+   {
+    "w": "a",
+    "t": 25.44
+   },
+   {
+    "w": "whole",
+    "t": 25.58
+   },
+   {
+    "w": "farm.",
+    "t": 25.94
+   }
+  ]
+ },
+ {
+  "line": 9,
+  "text": "And here's the strange part: the inspector is honest. He checks every tank, every time.",
+  "start": 26.44,
+  "end": 30.99,
+  "words": [
+   {
+    "w": "And",
+    "t": 26.44
+   },
+   {
+    "w": "here's",
+    "t": 26.54
+   },
+   {
+    "w": "the",
+    "t": 26.76
+   },
+   {
+    "w": "strange",
+    "t": 26.87
+   },
+   {
+    "w": "part:",
+    "t": 27.22
+   },
+   {
+    "w": "the",
+    "t": 27.56
+   },
+   {
+    "w": "inspector",
+    "t": 27.69
+   },
+   {
+    "w": "is",
+    "t": 28.29
+   },
+   {
+    "w": "honest.",
+    "t": 28.51
+   },
+   {
+    "w": "He",
+    "t": 29.03
+   },
+   {
+    "w": "checks",
+    "t": 29.17
+   },
+   {
+    "w": "every",
+    "t": 29.53
+   },
+   {
+    "w": "tank,",
+    "t": 29.81
+   },
+   {
+    "w": "every",
+    "t": 30.22
+   },
+   {
+    "w": "time.",
+    "t": 30.51
+   }
+  ]
+ },
+ {
+  "line": 10,
+  "text": "And every check makes the banks trust the man more… so every check makes him richer.",
+  "start": 31.04,
+  "end": 35.2,
+  "words": [
+   {
+    "w": "And",
+    "t": 31.04
+   },
+   {
+    "w": "every",
+    "t": 31.16
+   },
+   {
+    "w": "check",
+    "t": 31.45
+   },
+   {
+    "w": "makes",
+    "t": 31.73
+   },
+   {
+    "w": "the",
+    "t": 31.95
+   },
+   {
+    "w": "banks",
+    "t": 32.16
+   },
+   {
+    "w": "trust",
+    "t": 32.38
+   },
+   {
+    "w": "the",
+    "t": 32.62
+   },
+   {
+    "w": "man",
+    "t": 32.73
+   },
+   {
+    "w": "more…",
+    "t": 33.2
+   },
+   {
+    "w": "so",
+    "t": 33.44
+   },
+   {
+    "w": "every",
+    "t": 33.72
+   },
+   {
+    "w": "check",
+    "t": 34.12
+   },
+   {
+    "w": "makes",
+    "t": 34.37
+   },
+   {
+    "w": "him",
+    "t": 34.58
+   },
+   {
+    "w": "richer.",
+    "t": 34.76
+   }
+  ]
+ },
+ {
+  "line": 11,
+  "text": "Because under each hatch, there's something the inspector never sees.",
+  "start": 35.3,
+  "end": 38.43,
+  "words": [
+   {
+    "w": "Because",
+    "t": 35.3
+   },
+   {
+    "w": "under",
+    "t": 35.46
+   },
+   {
+    "w": "each",
+    "t": 35.75
+   },
+   {
+    "w": "hatch,",
+    "t": 35.96
+   },
+   {
+    "w": "there's",
+    "t": 36.44
+   },
+   {
+    "w": "something",
+    "t": 36.61
+   },
+   {
+    "w": "the",
+    "t": 36.89
+   },
+   {
+    "w": "inspector",
+    "t": 36.96
+   },
+   {
+    "w": "never",
+    "t": 37.61
+   },
+   {
+    "w": "sees.",
+    "t": 37.96
+   }
+  ]
+ },
+ {
+  "line": 12,
+  "text": "A small hidden compartment, right below the opening… filled with real oil.",
+  "start": 38.46,
+  "end": 42.19,
+  "words": [
+   {
+    "w": "A",
+    "t": 38.46
+   },
+   {
+    "w": "small",
+    "t": 38.61
+   },
+   {
+    "w": "hidden",
+    "t": 39.07
+   },
+   {
+    "w": "compartment,",
+    "t": 39.25
+   },
+   {
+    "w": "right",
+    "t": 39.89
+   },
+   {
+    "w": "below",
+    "t": 40.11
+   },
+   {
+    "w": "the",
+    "t": 40.36
+   },
+   {
+    "w": "opening…",
+    "t": 40.46
+   },
+   {
+    "w": "filled",
+    "t": 40.95
+   },
+   {
+    "w": "with",
+    "t": 41.27
+   },
+   {
+    "w": "real",
+    "t": 41.45
+   },
+   {
+    "w": "oil.",
+    "t": 41.8
+   }
+  ]
+ },
+ {
+  "line": 13,
+  "text": "That's where the stick goes.",
+  "start": 42.22,
+  "end": 43.4,
+  "words": [
+   {
+    "w": "That's",
+    "t": 42.22
+   },
+   {
+    "w": "where",
+    "t": 42.51
+   },
+   {
+    "w": "the",
+    "t": 42.65
+   },
+   {
+    "w": "stick",
+    "t": 42.83
+   },
+   {
+    "w": "goes.",
+    "t": 43.01
+   }
+  ]
+ },
+ {
+  "line": 14,
+  "text": "The rest of the tank? Water.",
+  "start": 43.44,
+  "end": 44.73,
+  "words": [
+   {
+    "w": "The",
+    "t": 43.44
+   },
+   {
+    "w": "rest",
+    "t": 43.58
+   },
+   {
+    "w": "of",
+    "t": 43.72
+   },
+   {
+    "w": "the",
+    "t": 43.79
+   },
+   {
+    "w": "tank?",
+    "t": 43.94
+   },
+   {
+    "w": "Water.",
+    "t": 44.29
+   }
+  ]
+ },
+ {
+  "line": 15,
+  "text": "And underground pipes pump that same oil to the next tank, ahead of him.",
+  "start": 44.78,
+  "end": 48.15,
+  "words": [
+   {
+    "w": "And",
+    "t": 44.78
+   },
+   {
+    "w": "underground",
+    "t": 44.9
+   },
+   {
+    "w": "pipes",
+    "t": 45.51
+   },
+   {
+    "w": "pump",
+    "t": 45.76
+   },
+   {
+    "w": "that",
+    "t": 45.97
+   },
+   {
+    "w": "same",
+    "t": 46.26
+   },
+   {
+    "w": "oil",
+    "t": 46.54
+   },
+   {
+    "w": "to",
+    "t": 46.79
+   },
+   {
+    "w": "the",
+    "t": 46.9
+   },
+   {
+    "w": "next",
+    "t": 47.04
+   },
+   {
+    "w": "tank,",
+    "t": 47.26
+   },
+   {
+    "w": "ahead",
+    "t": 47.62
+   },
+   {
+    "w": "of",
+    "t": 47.79
+   },
+   {
+    "w": "him.",
+    "t": 47.87
+   }
+  ]
+ },
+ {
+  "line": 16,
+  "text": "On paper, he now owns more cooking oil than the entire country.",
+  "start": 48.19,
+  "end": 51.62,
+  "words": [
+   {
+    "w": "On",
+    "t": 48.19
+   },
+   {
+    "w": "paper,",
+    "t": 48.33
+   },
+   {
+    "w": "he",
+    "t": 48.82
+   },
+   {
+    "w": "now",
+    "t": 49.07
+   },
+   {
+    "w": "owns",
+    "t": 49.25
+   },
+   {
+    "w": "more",
+    "t": 49.54
+   },
+   {
+    "w": "cooking",
+    "t": 49.75
+   },
+   {
+    "w": "oil",
+    "t": 50.11
+   },
+   {
+    "w": "than",
+    "t": 50.29
+   },
+   {
+    "w": "the",
+    "t": 50.39
+   },
+   {
+    "w": "entire",
+    "t": 50.64
+   },
+   {
+    "w": "country.",
+    "t": 51.39
+   }
+  ]
+ },
+ {
+  "line": 17,
+  "text": "Nobody does the math.",
+  "start": 51.7,
+  "end": 52.87,
+  "words": [
+   {
+    "w": "Nobody",
+    "t": 51.7
+   },
+   {
+    "w": "does",
+    "t": 52.05
+   },
+   {
+    "w": "the",
+    "t": 52.2
+   },
+   {
+    "w": "math.",
+    "t": 52.59
+   }
+  ]
+ },
+ {
+  "line": 18,
+  "text": "Until a tip-off. This time, the inspectors drain a tank to the bottom.",
+  "start": 53.04,
+  "end": 56.54,
+  "words": [
+   {
+    "w": "Until",
+    "t": 53.04
+   },
+   {
+    "w": "a",
+    "t": 53.28
+   },
+   {
+    "w": "tip-off.",
+    "t": 53.46
+   },
+   {
+    "w": "This",
+    "t": 54.03
+   },
+   {
+    "w": "time,",
+    "t": 54.24
+   },
+   {
+    "w": "the",
+    "t": 54.57
+   },
+   {
+    "w": "inspectors",
+    "t": 54.78
+   },
+   {
+    "w": "drain",
+    "t": 55.21
+   },
+   {
+    "w": "a",
+    "t": 55.42
+   },
+   {
+    "w": "tank",
+    "t": 55.53
+   },
+   {
+    "w": "to",
+    "t": 55.78
+   },
+   {
+    "w": "the",
+    "t": 55.88
+   },
+   {
+    "w": "bottom.",
+    "t": 56.35
+   }
+  ]
+ },
+ {
+  "line": 19,
+  "text": "Water. Tank after tank after tank.",
+  "start": 56.57,
+  "end": 58.95,
+  "words": [
+   {
+    "w": "Water.",
+    "t": 56.57
+   },
+   {
+    "w": "Tank",
+    "t": 57.03
+   },
+   {
+    "w": "after",
+    "t": 57.46
+   },
+   {
+    "w": "tank",
+    "t": 57.81
+   },
+   {
+    "w": "after",
+    "t": 58.17
+   },
+   {
+    "w": "tank.",
+    "t": 58.6
+   }
+  ]
+ },
+ {
+  "line": 20,
+  "text": "The banks lose 180 million dollars.",
+  "start": 59.0,
+  "end": 61.56,
+  "words": [
+   {
+    "w": "The",
+    "t": 59.0
+   },
+   {
+    "w": "banks",
+    "t": 59.19
+   },
+   {
+    "w": "lose",
+    "t": 59.4
+   },
+   {
+    "w": "180",
+    "t": 59.69
+   },
+   {
+    "w": "million",
+    "t": 60.62
+   },
+   {
+    "w": "dollars.",
+    "t": 61.08
+   }
+  ]
+ },
+ {
+  "line": 21,
+  "text": "The man is sent to prison for twenty years.",
+  "start": 61.6,
+  "end": 63.81,
+  "words": [
+   {
+    "w": "The",
+    "t": 61.6
+   },
+   {
+    "w": "man",
+    "t": 61.81
+   },
+   {
+    "w": "is",
+    "t": 61.99
+   },
+   {
+    "w": "sent",
+    "t": 62.1
+   },
+   {
+    "w": "to",
+    "t": 62.24
+   },
+   {
+    "w": "prison",
+    "t": 62.38
+   },
+   {
+    "w": "for",
+    "t": 62.74
+   },
+   {
+    "w": "twenty",
+    "t": 62.96
+   },
+   {
+    "w": "years.",
+    "t": 63.31
+   }
+  ]
+ }
+]

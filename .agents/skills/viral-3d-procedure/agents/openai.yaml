@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Everyday Procedure"
+  short_description: "Make the order of actions visible through hands and props"
+  default_prompt: "Use $viral-3d-procedure to plan an original 3D short in this format for the separate explainer channel."

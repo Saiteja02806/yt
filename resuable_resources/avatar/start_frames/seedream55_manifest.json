@@ -1,0 +1,34 @@
+{
+  "ref_urls": [
+    "https://resource2.heygen.ai/image/f6f6fec2ad7f4651beb04f685947c2f5/original.jpg",
+    "https://resource2.heygen.ai/image/f7f01ae6e02e474999f9bf66fa9f32f1/original.jpg",
+    "https://resource2.heygen.ai/image/8f259d700507409ab1b747f6b81e4ba8/original.jpg",
+    "https://resource2.heygen.ai/image/63ade16805a8406fb8fb21dae7ed0269/original.jpg"
+  ],
+  "results": [
+    {
+      "variant": "SF01_relaxed_hands_poised",
+      "task_id": "task_01a236f3ff5573959031de2c87f53fbc",
+      "cdn_url": "https://file.deepytb.com/media/tasks/task_dbd09128f29d4cf4afdf1abf7d56bdb6/0.png",
+      "local_jpg": "D:\\teja-chundu\\brand\\avatar\\start_frames\\SF01_relaxed_hands_poised_seedream55.jpg",
+      "local_png": "D:\\teja-chundu\\brand\\avatar\\start_frames\\SF01_relaxed_hands_poised_seedream55.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "credits": 57
+    },
+    {
+      "variant": "SF02_direct_mid_gesture",
+      "task_id": "task_01a236f49f80786999085dc627445fa6",
+      "cdn_url": "https://file.deepytb.com/media/tasks/task_4e18e2ff1d3b45e59a37b2bd698e58c3/0.png",
+      "local_jpg": "D:\\teja-chundu\\brand\\avatar\\start_frames\\SF02_direct_mid_gesture_seedream55.jpg",
+      "local_png": "D:\\teja-chundu\\brand\\avatar\\start_frames\\SF02_direct_mid_gesture_seedream55.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "credits": 57
+    }
+  ]
+}

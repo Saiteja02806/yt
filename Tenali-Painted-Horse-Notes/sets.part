@@ -1,0 +1,80 @@
+function artMap(mode){
+const cv=document.createElement('canvas');cv.width=1080;cv.height=810
+const c=cv.getContext('2d')
+function rect(x,y,w,h,f){c.fillStyle=f;c.fillRect(x,y,w,h)}
+function dot(x,y,a,b,f){c.fillStyle=f;c.beginPath();c.ellipse(x,y,a,b,0,0,7);c.fill()}
+function stroke(path,f,d){c.lineCap='round';c.strokeStyle=f;c.lineWidth=d;c.stroke(new Path2D(path))}
+rect(0,0,1080,810,'#ffe6b3')
+if(mode==='village'){
+rect(0,0,1080,420,'#98c9b6');dot(724,132,85,85,'#ffe4a0')
+for(let j=0;j<2;j++)many(7,i=>dot(i*193,420,209,120+Math.sin(i*4+j)*72+j*56,j?'#54806c':'#779f86'))
+rect(0,385,1080,425,'#b1b955')
+many(3,i=>{let x=260+i*262;rect(x,283,207,149,'#ffd69a');rect(x+84,347,49,85,'#603328')
+c.fillStyle='#bd4a29';c.fill(new Path2D('M'+(x-28)+' 309 l65 -97 h135 l63 97Z'))
+many(9,j=>stroke('M'+(x+43+j*14)+' 222 l'+((j-4)*12)+' 80','#ed8951',4))})
+stroke('M525 445 Q870 492 503 605T608 844','#edb766',105)
+stroke('M88 586 Q118 306 132 164 M101 391 L236 234','#703d28',44)
+many(24,i=>dot(137+142*Math.sin(i*7),158+92*Math.cos(i*2),92,57,i%2?'#195144':'#2f7053'))
+for(let i=0;i<2;i++){let x=257+i*153,y=411+i*40
+dot(x,y+308,78,15,'#928944');for(let s of [-1,1])rect(x+s*23-10,y+209,21,96,'#733523')
+rect(x-47,y+113,94,139,'#fbe4a3');dot(x,y+104,61,91,i?'#14626a':'#ab342c');dot(x,y,47,56,'#472528');dot(x,y-33,59,32,i?'#ef992d':'#faf0c5')
+stroke('M'+(x-37)+' '+(y+58)+'l73 104','#ffc859',16)}
+for(let x of [808,856,985,1031])rect(x,590,18,128,'#713728')
+dot(947,560,165,84,'#fff3c9');dot(879,532,58,48,'#89452a');dot(1026,575,48,59,'#87432a')
+stroke('M811 524 Q747 568 778 673','#492326',10);dot(778,674,12,28,'#492326')
+}else{
+many(6,i=>stroke('M1090 '+(234+5*i)+' C856 216 804 532 '+(597+8*i)+' '+(451+11*i)+' Q490 '+(416+i*10)+' 456 '+(497+7*i),'#291e26',7+i))
+many(26,i=>stroke('M'+(260+i*28)+' 700 l'+(31*Math.sin(i*34))+' '+(-28-68*Math.abs(Math.sin(i*7))),'#538743',7))}
+let seed=7;for(let i=0;i<36000;i++){seed=seed*16807%2147483647;rect(seed%1080,Math.floor(seed/1080)%810,2,2,'#502a1611')}
+const t=new T.CanvasTexture(cv);t.colorSpace=T.SRGBColorSpace;return new T.MeshBasicMaterial({map:t})}
+function painting(p,m,x,z){
+let a=group(p,x,0,z);a.name=m
+for(let s of [-1,1])limb(a,0x663328,[.85*s,0,0],[.45*s,2.4,-.14],.05,.042)
+box(a,0x743625,0,1.47,0,2.34,1.8,.1)
+box(a,G,0,1.47,.061,2.27,1.73,.034)
+mesh(a,new T.PlaneGeometry(2.16,1.62),artMap(m),0,1.47,.081)
+if(m==='covered'){
+let g=new T.PlaneGeometry(2.45,2.13,100,32),q=g.attributes.position
+for(let i=0;i<q.count;i++){let x=q.getX(i);q.setZ(i,.056*Math.cos(x*18));q.setY(i,q.getY(i)+.034*Math.cos(x*11))}
+g.computeVertexNormals();mesh(a,g,R,0,1.37,.17);line(a,G,.018,...many(60,i=>{let x=i/59*2.44-1.22;return [x,.38+.034*Math.cos(x*11),.185+.056*Math.cos(x*18)]}))}
+return a}
+function lamp(p,x,z){
+turn(p,G,x,0,z,[[0,.19],[.06,.19],[.12,.09],[.23,.058],[.28,.1],[.33,.044],[.69,.038],[.8,.21],[.84,.22],[.84,0]])
+many(5,i=>egg(p,new T.MeshBasicMaterial({color:0xffdf77}),x+.173*Math.cos(i*1.257),.89,z+.173*Math.sin(i*1.257),.023,.067,.023))}
+function palace(p,studio=false){
+let stone=studio?0xaf6040:0xd09059
+box(p,0xb87451,0,-.09,0,20,.18,23)
+box(p,studio?0xd18a5d:0x13454d,0,3,-5.51,16,7,.3)
+for(let s of [-1,1]){
+box(p,0xffd69b,s*5,2.9,0,.18,6,16)
+for(let j=0;j<4;j++){let x=s*3.36,z=3-j*2.6
+box(p,stone,x,2.47,z,.48,4.94,.48).rotation.y=.3
+for(let [y,a] of [[.17,.87],[.4,.69],[.53,.61],[3.65,.58],[3.82,.76],[4.06,1.01]])box(p,stone,x,y,z,a,.19,a)
+for(let y of [.59,.75,3.52,3.72,3.95])box(p,G,x,y,z,.71,.049,.71)
+box(p,stone,x*.84,4.03,z,1.9,.29,.36).rotation.z=s*.56
+if(s===1)box(p,0x793026,0,4.53,z,7.45,.38,.62)}
+for(let j=0;j<3;j++){
+let x=s*(1.48+j*1.1)
+box(p,G,x,2.09,-5.3,.94,3.36,.083)
+box(p,new T.MeshBasicMaterial({color:0xffd499}),x,2.09,-5.23,.81,3.17,.08)
+for(let i=0;i<6;i++)box(p,stone,x-.38+i*.152,2.09,-5.15,.047,3.19,.07)
+for(let i=0;i<12;i++)box(p,stone,x,.55+.278*i,-5.13,.86,.032,.055)}
+for(let i=0;i<6;i++)box(p,i%2?R:0x831c35,s*(2.64+.105*i),2.13,-4.57,.165,4.26,.22)
+lamp(p,s*2.02,-2.2)}
+box(p,studio?B:R,0,.009,.6,3.41,.018,10)
+for(let s of [-1,1])for(let x of [1.49,1.62])box(p,G,x*s,.021,.6,.037,.007,10)
+if(!studio){
+let a=group(p,0,0,-3.67)
+for(let j=0;j<3;j++)box(a,j===2?G:0x873d26,0,.082+j*.155,0,3.45-j*.46,.154,2.22-j*.41)
+box(a,0x713326,0,.705,0,1.54,.47,.94)
+box(a,R,0,.999,0,1.62,.19,1)
+egg(a,G,0,1.73,-.47,.909,1.33,.16);egg(a,R,0,1.73,-.365,.808,1.232,.16)
+for(let s of [-1,1]){box(a,G,s*.748,1.12,0,.13,.4,.98);egg(a,G,s*.748,1.35,.429,.114)}
+many(24,i=>{let t=i*pi/12;egg(a,G,1.054*Math.cos(t),2.65+1.054*Math.sin(t),-.77,.085,.38,.11).rotation.z=t-pi/2})
+egg(a,G,0,2.65,-.79,.945,.945,.09)
+}else{
+box(p,0x693621,-1.87,.65,.1,1.52,.1,.79)
+for(let s of [-1,1])box(p,0x6d3623,-1.87+.61*s,.323,.1,.09,.646,.68)
+for(let j=0;j<4;j++){let x=-2.41+.352*j;turn(p,[R,B,F,W][j],x,.7,.21,[[0,.09],[.12,.132],[.19,.089],[.21,.105],[.21,0]])
+if(!j)many(6,i=>limb(p,0x572e23,[x,.87,.21],[x+(i-2.5)*.066,1.3+.096*Math.sin(i),.21],.012,.014))}
+}}

@@ -1,0 +1,10 @@
+{
+  "mp4": "panic-lab/Bapurao-V6-vs-Boris-final.mp4",
+  "duration_s": 15.0,
+  "decode_errors": 0,
+  "lufs": -14.7,
+  "true_peak_dbfs": -2.1,
+  "qa_strip": "panic-lab/Bapurao-V6-vs-Boris-qa\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

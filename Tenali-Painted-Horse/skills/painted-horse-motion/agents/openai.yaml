@@ -1,0 +1,4 @@
+interface:
+  display_name: "Painted Horse Motion"
+  short_description: "Animate grounded walks and cloth in Three.js"
+  default_prompt: "Use $painted-horse-motion to stage and inspect a grounded walk in my supplied Three.js pack."

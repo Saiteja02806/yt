@@ -1,0 +1,14 @@
+{
+  "duration_seconds": 15,
+  "decoded_picture_frames": 360,
+  "rate_fps": 24,
+  "format": "720 x 1280",
+  "audio": "48 kHz stereo original sound design",
+  "isolated_flash_frames": [],
+  "darkest_frame_mean": 50.1,
+  "tap_picture_frame": 132,
+  "tap_time_seconds": 5.458333333333333,
+  "tap_audio_offset_samples": 0,
+  "tap_audio_source_correlation": 0.99923,
+  "final_half_second_rms": 0.0
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Everyday Cast"
+  short_description: "Design contemporary Indian cartoon characters"
+  default_prompt: "Use $everyday-cast to design a neighbourhood shopkeeper in my supplied Three.js project."

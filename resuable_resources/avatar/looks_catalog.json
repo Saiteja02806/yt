@@ -1,0 +1,42 @@
+{
+  "identity_pack_version": "2026-12-02-clean-v2",
+  "winning_model": "openai/gpt-5.4-image-2",
+  "runner_up_model": "google/gemini-3-pro-image",
+  "user_rules_locked": [
+    "Clean, plain, uncluttered wall backgrounds copied from D:\\yt_videos (NO bookshelves, NO plants, NO posters, NO lamps, NO chair headrests)",
+    "Normal everyday plain matte black t-shirt (NO fancy sweaters or jackets)",
+    "Soft natural real-camera lighting (NO waxy beauty filter, NO harsh gritty HDR)"
+  ],
+  "approved_clean_looks": [
+    {
+      "look_id": "C01_clean_grey_wall",
+      "model": "openai/gpt-5.4-image-2",
+      "file": "D:\\teja-chundu\\brand\\avatar\\looks\\teja_C01_clean_grey_wall_gpt54.jpg",
+      "reference_match": "3D Motion Studio / BLA (plain light-grey wall + plain black tee)",
+      "used_in_episodes": []
+    },
+    {
+      "look_id": "C02_clean_grey_mic",
+      "model": "openai/gpt-5.4-image-2",
+      "file": "D:\\teja-chundu\\brand\\avatar\\looks\\teja_C02_clean_grey_mic_gpt54.jpg",
+      "heygen_avatar_id": "64e5261e83bd0a3b7f12c166dc318295",
+      "heygen_cost_notes": "Photo avatar registered once ($2.63); reuse --avatar-id for ~$0.12 per 3s Avatar IV hook!",
+      "reference_match": "MAGI-2 / 25 Claude Plugins (plain light-grey wall + plain black tee + broadcast mic)",
+      "used_in_episodes": [
+        "ep01-tolan-900k-three-design-tricks"
+      ]
+    },
+    {
+      "look_id": "C04_clean_charcoal_wall",
+      "model": "openai/gpt-5.4-image-2",
+      "file": "D:\\teja-chundu\\brand\\avatar\\looks\\teja_C04_clean_charcoal_gpt54.jpg",
+      "reference_match": "Clean dark Mode B matte charcoal wall + plain black tee (zero lamps/props)",
+      "used_in_episodes": []
+    }
+  ],
+  "rejected_cluttered_looks": [
+    "L03_olive_wood",
+    "L04_forest_study",
+    "L05_brown_halfzip"
+  ]
+}

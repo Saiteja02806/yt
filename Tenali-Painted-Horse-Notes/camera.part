@@ -1,0 +1,37 @@
+function pouch(p,x,y,z){
+turn(p,R,x,y,z,[[0,.07],[.05,.135],[.16,.123],[.235,.059],[.293,.11],[.298,0]],.9,.047)
+ring(p,G,x,y+.227,z,.07,.014)
+many(7,i=>turn(p,G,x+.16+.056*Math.sin(i*6.8),y+.019*i,z+.08,[[0,.053],[.018,.053],[.018,0]]))}
+function render(){
+const key=location.search.slice(1)||'cast',n=Number(key),portrait=Number.isInteger(n),panel=['village','tail'].includes(key)
+let w=portrait?800:panel?1200:1600,h=portrait?1040:panel?900:900
+r.setSize(w,h);S.background=new T.Color(0xffdfa0)
+const cam=new T.PerspectiveCamera(34,w/h,.03,60)
+function view(pos,at){cam.position.set(...pos);cam.lookAt(...at)}
+S.add(new T.HemisphereLight(0xfff2df,0xd19a86,1.64))
+let sun=put(S,new T.DirectionalLight(0xffe0b1,2.38),-4,7,4);sun.castShadow=true
+Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7,near:.3,far:23});sun.shadow.mapSize.set(2048,2048);sun.shadow.normalBias=.009
+put(S,new T.DirectionalLight(0xffd09c,2.13),3,4,-4)
+if(panel){
+const plane=mesh(S,new T.PlaneGeometry(4,3),artMap(key),0,0,0);view([0,0,1.5/Math.tan(17*pi/180)],[0,0,0])
+}else if(portrait||key==='cast'){
+box(S,0x16454b,0,1,-2,23,12,.2);box(S,0x997357,0,-.062,0,20,.124,20)
+for(const y of [.15,.24,2.9,2.97])box(S,G,0,y,-1.87,20,.018,.03)
+if(portrait){actor(S,n,0,0,n===2?-.3:.24);view([0,1.62,5.02],[0,1.355,0])}
+else{many(5,i=>actor(S,i,(i-2)*1.36,0,(2-i)*.135));view([0,1.82,6.72],[0,1.335,0])}
+}else{
+const studio=key==='workshop'
+palace(S,studio)
+if(key==='court'){view([1.18,2.18,5.53],[0,1.65,-2.03]);pouch(S,1.51,.024,-1.7)}
+else if(studio){painting(S,'village',.52,-.46);view([1.32,2.16,5.82],[-.28,1.45,-.37])}
+else{
+const reveal=key==='reveal',gift=key==='reward'
+if(!gift)painting(S,key==='covered'?'covered':reveal?'tail':'village',0,-.5)
+if(gift){box(S,0x6c3223,0,.68,-.03,1.02,.11,.69);box(S,G,0,.35,-.03,.24,.67,.24);pouch(S,-.09,.74,.02)}
+actor(S,1,gift?-.71:-1.88,-.34,.57,gift?'laugh':'rest')
+actor(S,key==='arrival'?2:0,gift?.77:1.81,-.08,-.57)
+view([.43,1.73,gift?4.98:6.19],[0,1.36,-.34])
+}}
+r.render(S,cam)
+const gl=r.getContext();window.driver=gl.getParameter(gl.getExtension('WEBGL_debug_renderer_info').UNMASKED_RENDERER_WEBGL)
+}render()

@@ -1,0 +1,10 @@
+{
+  "mp4": "robots-what-if/final/robots_8b_te_v7.mp4",
+  "duration_s": 44.433,
+  "decode_errors": 0,
+  "lufs": -14.1,
+  "true_peak_dbfs": -1.9,
+  "qa_strip": "robots-what-if/preview/qa-v7\\qa_strip.jpg",
+  "fails": [],
+  "warns": []
+}

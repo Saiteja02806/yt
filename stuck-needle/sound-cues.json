@@ -1,0 +1,192 @@
+[
+  {
+    "frame": 1,
+    "seconds": 0.0,
+    "sound": "room tone"
+  },
+  {
+    "frame": 13,
+    "seconds": 0.5,
+    "sound": "pipe knock 1"
+  },
+  {
+    "frame": 36,
+    "seconds": 1.4583333333333333,
+    "sound": "pipe knock 2"
+  },
+  {
+    "frame": 54,
+    "seconds": 2.2083333333333335,
+    "sound": "pipe knock 3"
+  },
+  {
+    "frame": 67,
+    "seconds": 2.75,
+    "sound": "pipe knock 4"
+  },
+  {
+    "frame": 78,
+    "seconds": 3.2083333333333335,
+    "sound": "pipe knock 5"
+  },
+  {
+    "frame": 88,
+    "seconds": 3.625,
+    "sound": "pipe knock 6"
+  },
+  {
+    "frame": 99,
+    "seconds": 4.083333333333333,
+    "sound": "pipe knock 7"
+  },
+  {
+    "frame": 108,
+    "seconds": 4.458333333333333,
+    "sound": "pipe knock 8"
+  },
+  {
+    "frame": 117,
+    "seconds": 4.833333333333333,
+    "sound": "pipe knock 9"
+  },
+  {
+    "frame": 125,
+    "seconds": 5.166666666666667,
+    "sound": "pipe knock 10"
+  },
+  {
+    "frame": 131,
+    "seconds": 5.416666666666667,
+    "sound": "pipe knock 11"
+  },
+  {
+    "frame": 132,
+    "seconds": 5.458333333333333,
+    "sound": "fingertip on glass"
+  },
+  {
+    "frame": 134,
+    "seconds": 5.541666666666667,
+    "sound": "needle click"
+  },
+  {
+    "frame": 136,
+    "seconds": 5.625,
+    "sound": "needle click"
+  },
+  {
+    "frame": 140,
+    "seconds": 5.791666666666667,
+    "sound": "needle click"
+  },
+  {
+    "frame": 151,
+    "seconds": 6.25,
+    "sound": "pipe knock 12"
+  },
+  {
+    "frame": 161,
+    "seconds": 6.666666666666667,
+    "sound": "pipe knock 13"
+  },
+  {
+    "frame": 163,
+    "seconds": 6.75,
+    "sound": "sleeve and grip"
+  },
+  {
+    "frame": 169,
+    "seconds": 7.0,
+    "sound": "pipe knock 14"
+  },
+  {
+    "frame": 172,
+    "seconds": 7.125,
+    "sound": "sleeve and grip"
+  },
+  {
+    "frame": 177,
+    "seconds": 7.333333333333333,
+    "sound": "pipe knock 15"
+  },
+  {
+    "frame": 182,
+    "seconds": 7.541666666666667,
+    "sound": "sleeve and grip"
+  },
+  {
+    "frame": 183,
+    "seconds": 7.583333333333333,
+    "sound": "wheel creak"
+  },
+  {
+    "frame": 186,
+    "seconds": 7.708333333333333,
+    "sound": "pipe knock 16"
+  },
+  {
+    "frame": 189,
+    "seconds": 7.833333333333333,
+    "sound": "sleeve and grip"
+  },
+  {
+    "frame": 195,
+    "seconds": 8.083333333333334,
+    "sound": "pipe knock 17"
+  },
+  {
+    "frame": 205,
+    "seconds": 8.5,
+    "sound": "pipe knock 18"
+  },
+  {
+    "frame": 216,
+    "seconds": 8.958333333333334,
+    "sound": "pipe knock 19"
+  },
+  {
+    "frame": 218,
+    "seconds": 9.041666666666666,
+    "sound": "sleeve and grip"
+  },
+  {
+    "frame": 229,
+    "seconds": 9.5,
+    "sound": "pipe knock 20"
+  },
+  {
+    "frame": 243,
+    "seconds": 10.083333333333334,
+    "sound": "pipe knock 21"
+  },
+  {
+    "frame": 246,
+    "seconds": 10.208333333333334,
+    "sound": "sleeve and grip"
+  },
+  {
+    "frame": 259,
+    "seconds": 10.75,
+    "sound": "pipe knock 22"
+  },
+  {
+    "frame": 271,
+    "seconds": 11.25,
+    "sound": "pipe knock 23"
+  },
+  {
+    "frame": 282,
+    "seconds": 11.708333333333334,
+    "sound": "pressure releases"
+  },
+  {
+    "frame": 288,
+    "seconds": 11.958333333333334,
+    "sound": "pipe knock 24"
+  },
+  {
+    "frame": 305,
+    "seconds": 12.666666666666666,
+    "sound": "pipe knock 25"
+  }
+]
